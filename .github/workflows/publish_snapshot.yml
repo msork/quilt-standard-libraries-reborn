@@ -3,6 +3,7 @@ on: [push]
 
 jobs:
   build:
+    if: github.repository == 'QuiltMC/quilt-standard-libraries'
     strategy:
       matrix:
         java: [21]

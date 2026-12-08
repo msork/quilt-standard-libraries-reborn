@@ -1,0 +1,3407 @@
+{
+  "observed": "2026-12-08",
+  "source_endpoints": [
+    "https://api.github.com/repos/QuiltMC/quilt-standard-libraries/pulls?state=all&per_page=100&page=N",
+    "https://api.github.com/repos/QuiltMC/quilt-standard-libraries/forks?sort=newest&per_page=100",
+    "https://api.github.com/search/repositories?q=quilt+standard+libraries+in:name,description&per_page=100"
+  ],
+  "pull_requests": [
+    {
+      "number": 401,
+      "title": "Fix being unable to join single player worlds",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/401",
+      "updated_at": "2026-01-14T05:38:25Z",
+      "merged_at": "2026-01-14T05:38:25Z",
+      "base": "1.21.5",
+      "head": "quilt-joining-singleplayer-fix",
+      "head_sha": "bda0e982c40cc26f9ecca2b5ad8e09257a1d071e"
+    },
+    {
+      "number": 400,
+      "title": "Fix Quilt clients being unable to connect to Quilt servers",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/400",
+      "updated_at": "2026-01-13T23:00:15Z",
+      "merged_at": "2026-01-13T23:00:15Z",
+      "base": "1.21.5",
+      "head": "quilt-server-connection-fix",
+      "head_sha": "8a325566b0ee61fd12998b1cd119b5811d9d37ca"
+    },
+    {
+      "number": 399,
+      "title": "Changes for QFAPI",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/399",
+      "updated_at": "2025-09-21T22:23:08Z",
+      "merged_at": "2025-09-21T22:23:07Z",
+      "base": "1.21",
+      "head": "changes-for-qfapi",
+      "head_sha": "ca5fda5ad1394a2925992cd4e1e6caec1368ddfc"
+    },
+    {
+      "number": 398,
+      "title": "Attempt to fix #391",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/398",
+      "updated_at": "2025-09-23T12:33:10Z",
+      "merged_at": "2025-09-21T22:11:15Z",
+      "base": "1.20",
+      "head": "fix/issue-391",
+      "head_sha": "0ba207dfd6704f68ec091d84a15a4d3e4ab1fa05"
+    },
+    {
+      "number": 396,
+      "title": "Registry Builder API",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/396",
+      "updated_at": "2025-09-23T18:16:28Z",
+      "merged_at": null,
+      "base": "1.21.5",
+      "head": "feat/registry-builder",
+      "head_sha": "5ee437e5d54e4fbe2ad5d25f98afc7d1953f1e37"
+    },
+    {
+      "number": 395,
+      "title": "RegistryEntryAttachment: tiny doc fix",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/395",
+      "updated_at": "2025-09-08T19:34:14Z",
+      "merged_at": "2025-09-08T19:34:14Z",
+      "base": "1.21.5",
+      "head": "patch-1",
+      "head_sha": "b1f55ac8b6f412d1dd873822c7a08ab2de604fe7"
+    },
+    {
+      "number": 394,
+      "title": "Improve how the new ConsumeEffects are handled",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/394",
+      "updated_at": "2025-09-18T19:17:36Z",
+      "merged_at": null,
+      "base": "1.21.5",
+      "head": "ImproveStatusEffectRemovalReasons",
+      "head_sha": "c579ea538a6aafccf77134441782dfd2084b06bf"
+    },
+    {
+      "number": 393,
+      "title": "Port to 1.21.6",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/393",
+      "updated_at": "2025-07-24T00:17:10Z",
+      "merged_at": null,
+      "base": "1.21.5",
+      "head": "1.21.6",
+      "head_sha": "5e0049b1cf8c3b8a54e39d895cb692dc882c4d1f"
+    },
+    {
+      "number": 388,
+      "title": "Port to 1.21.5",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/388",
+      "updated_at": "2025-07-23T23:59:29Z",
+      "merged_at": "2025-07-23T23:59:29Z",
+      "base": "1.21.5",
+      "head": "1.21.4",
+      "head_sha": "5767fcb7b05926b976434eced71fb10a126e2356"
+    },
+    {
+      "number": 387,
+      "title": "Backport the status effect changes",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/387",
+      "updated_at": "2024-12-02T03:27:11Z",
+      "merged_at": "2024-12-02T03:27:08Z",
+      "base": "1.20",
+      "head": "backport-status-effect-improvements",
+      "head_sha": "45623229876af89bb57db90369931ffcd8d12000"
+    },
+    {
+      "number": 384,
+      "title": "fix oversights in issue templates",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/384",
+      "updated_at": "2024-08-25T00:02:49Z",
+      "merged_at": "2024-08-24T23:53:05Z",
+      "base": "1.21",
+      "head": "fix-oversights",
+      "head_sha": "0f896670279635e6bec31fb626c894faadfcdedf"
+    },
+    {
+      "number": 383,
+      "title": "Improve mixin quality for Status Effect API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/383",
+      "updated_at": "2024-12-02T02:43:48Z",
+      "merged_at": "2024-12-02T02:43:27Z",
+      "base": "1.21",
+      "head": "remove-overwrites",
+      "head_sha": "7bf32efa3a4c8dd021d022a0c92415ea103a8af8"
+    },
+    {
+      "number": 382,
+      "title": "Fix remaining injected interface",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/382",
+      "updated_at": "2024-08-23T01:00:17Z",
+      "merged_at": "2024-08-23T01:00:14Z",
+      "base": "1.21",
+      "head": "fix-iiface",
+      "head_sha": "68ad5491135aff17dc839458f85c2d5597e19b3e"
+    },
+    {
+      "number": 380,
+      "title": "add issue templates",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/380",
+      "updated_at": "2024-08-24T22:56:49Z",
+      "merged_at": "2024-08-24T22:56:49Z",
+      "base": "1.21",
+      "head": "1.21",
+      "head_sha": "3d98d1ab2329ea6685a48b9fa0e704d2fe29433c"
+    },
+    {
+      "number": 379,
+      "title": "Update FAPI/QSL comparative table",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/379",
+      "updated_at": "2024-08-25T18:25:33Z",
+      "merged_at": null,
+      "base": "1.21",
+      "head": "readme-fix",
+      "head_sha": "537e094fd777aa41384a4805353f1ab39008aaa8"
+    },
+    {
+      "number": 378,
+      "title": "update discord link -- fixes #355",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/378",
+      "updated_at": "2024-07-23T17:49:35Z",
+      "merged_at": "2024-07-23T17:49:26Z",
+      "base": "1.21",
+      "head": "ix0rai-patch-1",
+      "head_sha": "b347ad236ca25da35d63453d8cb74aba92bac59d"
+    },
+    {
+      "number": 375,
+      "title": "Port a few modules up to 1.21",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/375",
+      "updated_at": "2024-07-31T18:43:28Z",
+      "merged_at": "2024-07-31T18:43:28Z",
+      "base": "1.21",
+      "head": "1.21",
+      "head_sha": "3bd4edacc6f95580fd5593ae12dcb7ac5d295323"
+    },
+    {
+      "number": 373,
+      "title": "Backport fixed Recipe Remainder API to 1.20.1",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/373",
+      "updated_at": "2024-07-06T04:50:40Z",
+      "merged_at": "2024-07-06T04:50:40Z",
+      "base": "1.20",
+      "head": "backport/recipe_remainder",
+      "head_sha": "6d6a5a888fece9b95f22fecc6f26779361986240"
+    },
+    {
+      "number": 372,
+      "title": "1.20.6",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/372",
+      "updated_at": "2024-06-28T16:43:55Z",
+      "merged_at": "2024-06-28T16:43:54Z",
+      "base": "1.20.3",
+      "head": "1.20.6",
+      "head_sha": "4b27a80e183f65eae0d9afc620e812c5a79bd35d"
+    },
+    {
+      "number": 370,
+      "title": "Update to 1.20.5",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/370",
+      "updated_at": "2024-06-02T20:39:45Z",
+      "merged_at": null,
+      "base": "1.20.3",
+      "head": "1.20.5",
+      "head_sha": "006be142763cddd3c759fa44fad531cc0422aab8"
+    },
+    {
+      "number": 366,
+      "title": "Fix Recipe Remainder API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/366",
+      "updated_at": "2024-04-02T15:56:50Z",
+      "merged_at": "2024-04-02T15:56:50Z",
+      "base": "1.20.3",
+      "head": "fix-recipe-remainders",
+      "head_sha": "0e992cf3b05ad10a2c2b7247f5b1c23203555ef2"
+    },
+    {
+      "number": 363,
+      "title": "Move the registry sync earlier",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/363",
+      "updated_at": "2024-02-11T01:59:46Z",
+      "merged_at": "2024-02-11T01:59:45Z",
+      "base": "1.20.2",
+      "head": "sync-registry-first",
+      "head_sha": "a7d96e0a768aefbe6babc2a356281d8eded33590"
+    },
+    {
+      "number": 360,
+      "title": "Update RecipeManagerMixin.java",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/360",
+      "updated_at": "2024-01-28T05:30:27Z",
+      "merged_at": "2024-01-28T05:30:27Z",
+      "base": "1.20.2",
+      "head": "patch-1",
+      "head_sha": "118483d7efc3142fd354ba0618c002c4fda98792"
+    },
+    {
+      "number": 359,
+      "title": "Qfapi fixes",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/359",
+      "updated_at": "2024-01-17T22:19:29Z",
+      "merged_at": "2024-01-17T22:19:29Z",
+      "base": "1.20.2",
+      "head": "qfapi-fixes",
+      "head_sha": "c34e5bf5e69f083f80141b76213b4ec14d86f6e2"
+    },
+    {
+      "number": 356,
+      "title": "Support for 1.20.3/4",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/356",
+      "updated_at": "2024-03-15T06:52:06Z",
+      "merged_at": "2024-03-15T06:16:11Z",
+      "base": "1.20.3",
+      "head": "1.20.4",
+      "head_sha": "f578bfcc9b68976d93499657ed3a29c5f38874a5"
+    },
+    {
+      "number": 354,
+      "title": "Switch licenser plugin.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/354",
+      "updated_at": "2024-01-08T21:59:28Z",
+      "merged_at": "2024-01-08T21:59:27Z",
+      "base": "1.20.2",
+      "head": "refactor/new_licenser",
+      "head_sha": "5ccf73a24d408aad1581d8ac1eb930604ef692db"
+    },
+    {
+      "number": 350,
+      "title": "Update villager constructors to support rebalanced types",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/350",
+      "updated_at": "2024-05-29T02:44:38Z",
+      "merged_at": "2023-10-09T23:57:20Z",
+      "base": "1.20.2",
+      "head": "qfapi-fixes",
+      "head_sha": "2119afb9daf4bab7d86bcc714637467b599c27bc"
+    },
+    {
+      "number": 349,
+      "title": "RegistryEntryAttachment: add (Number)RangeBuilder methods",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/349",
+      "updated_at": "2024-07-31T18:55:20Z",
+      "merged_at": "2024-07-31T18:55:19Z",
+      "base": "1.21",
+      "head": "feature/rea-range-codecs",
+      "head_sha": "128a5f10a4bf1722c64c8ad49e39ae7867dea708"
+    },
+    {
+      "number": 348,
+      "title": "Italian translation",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/348",
+      "updated_at": "2026-07-15T19:17:34Z",
+      "merged_at": null,
+      "base": "1.20",
+      "head": "patch-1",
+      "head_sha": "100f40408ed1245e57766bbf6635ee09ad4b62e8"
+    },
+    {
+      "number": 347,
+      "title": "1.19.4 feature backports ",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/347",
+      "updated_at": "2023-10-01T01:17:58Z",
+      "merged_at": "2023-10-01T01:17:58Z",
+      "base": "1.19.4",
+      "head": "feature/backportmania-1.19.4",
+      "head_sha": "662e6b032371de2b61120119956c8e9a5595d50a"
+    },
+    {
+      "number": 346,
+      "title": "1.20.2",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/346",
+      "updated_at": "2023-10-03T00:17:52Z",
+      "merged_at": "2023-10-03T00:04:54Z",
+      "base": "1.20.2",
+      "head": "1.20.2",
+      "head_sha": "1569000187d65053bc9d45c2ed23274f96901ae8"
+    },
+    {
+      "number": 342,
+      "title": "Add missing null handling to `GroupResourcePack`",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/342",
+      "updated_at": "2024-07-31T21:14:25Z",
+      "merged_at": null,
+      "base": "1.21",
+      "head": "group-rsc-pack-null-fixes",
+      "head_sha": "5b7dcd00cfbf5ef71deaf1e2e0dea214a5f08708"
+    },
+    {
+      "number": 341,
+      "title": "Update to QLoader 0.20.1, migrate RegSync config to `ReflectiveConfig`",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/341",
+      "updated_at": "2023-09-05T19:28:39Z",
+      "merged_at": "2023-09-05T19:28:39Z",
+      "base": "1.20",
+      "head": "refactor/better_config",
+      "head_sha": "83ba6658d2d8b62d3f8095e5d464ad7e67267701"
+    },
+    {
+      "number": 340,
+      "title": "Add support for BowExtensions to modify FOV like the vanilla bow.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/340",
+      "updated_at": "2023-12-15T22:05:55Z",
+      "merged_at": null,
+      "base": "1.20",
+      "head": "BowExtensionsFov",
+      "head_sha": "1e9a17cacfe62e0f454f9fa6a2032e8c207f1ac2"
+    },
+    {
+      "number": 339,
+      "title": "Fix NPE when non-BlockEntity calls `AbstractFurnaceBlockEntity#craftRecipe`",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/339",
+      "updated_at": "2023-09-05T19:47:29Z",
+      "merged_at": "2023-09-05T19:47:28Z",
+      "base": "1.20",
+      "head": "furnace_npe",
+      "head_sha": "b6563564da8f54158dcb536eaf5ccc82674db0fc"
+    },
+    {
+      "number": 337,
+      "title": "[1.20.2] Compress the `entity` library and rename the `entity` module to `entity_extensions`",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/337",
+      "updated_at": "2024-05-29T02:44:40Z",
+      "merged_at": null,
+      "base": "1.20.2",
+      "head": "entity-refactor",
+      "head_sha": "4bc7ed93ff32f9e6217f243a10d3a254c9b43327"
+    },
+    {
+      "number": 336,
+      "title": "[1.20.2] Initial port work; port resource loader",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/336",
+      "updated_at": "2024-05-29T02:44:55Z",
+      "merged_at": null,
+      "base": "1.20.2",
+      "head": "1.20.2-port",
+      "head_sha": "64562dfa835160e928804b285fd2d52921baaf0f"
+    },
+    {
+      "number": 334,
+      "title": "[1.20.2] Rename \"Main mod protocol\" -> \"modpack protocol\", add documentation",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/334",
+      "updated_at": "2024-05-29T02:45:25Z",
+      "merged_at": null,
+      "base": "1.20.2",
+      "head": "registry-docs",
+      "head_sha": "47c6a58fb5ef5f5a06c4856cb5e0c1a2774944a7"
+    },
+    {
+      "number": 333,
+      "title": "Remove nether param. range list caching, fixing #332",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/333",
+      "updated_at": "2023-07-29T03:33:09Z",
+      "merged_at": null,
+      "base": "1.20",
+      "head": "bugfix/fix-qsl#332-aka-qfapi#109",
+      "head_sha": "550b0c2708695b671f5c103b42b87632c11a459b"
+    },
+    {
+      "number": 331,
+      "title": "Add missing icon to data callback library",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/331",
+      "updated_at": "2023-07-28T01:11:14Z",
+      "merged_at": "2023-07-28T01:11:14Z",
+      "base": "1.20",
+      "head": "add-missing-data-callback-icon",
+      "head_sha": "c4f01bb025c0cd9dfb85949f62f4d871265feaaa"
+    },
+    {
+      "number": 330,
+      "title": "Add system for Dynamic Registry Flags",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/330",
+      "updated_at": "2023-07-31T21:00:27Z",
+      "merged_at": "2023-07-31T21:00:26Z",
+      "base": "1.20",
+      "head": "feature/dynamic-registry-flags",
+      "head_sha": "12c2b82696db0488d4bb510724267808aa65dff4"
+    },
+    {
+      "number": 329,
+      "title": "Fix: Modify Tag path behavior in Dynamic Registries",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/329",
+      "updated_at": "2023-07-31T20:40:57Z",
+      "merged_at": "2023-07-31T20:40:57Z",
+      "base": "1.20",
+      "head": "tweak/tag-namespace-appender",
+      "head_sha": "c4f563493eccc6472c7c6c961b9026c8d6ed6b98"
+    },
+    {
+      "number": 328,
+      "title": "Fix the %s issues (#325)",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/328",
+      "updated_at": "2023-07-22T10:56:41Z",
+      "merged_at": "2023-07-22T10:56:40Z",
+      "base": "1.20",
+      "head": "fix/325",
+      "head_sha": "efd8a9941b0c03c5ff88bee1419abe1c98745393"
+    },
+    {
+      "number": 326,
+      "title": "Flatten Bundled Packets",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/326",
+      "updated_at": "2023-07-24T15:41:25Z",
+      "merged_at": "2023-07-24T15:41:25Z",
+      "base": "1.20",
+      "head": "1.20-bundle-packet-flattening",
+      "head_sha": "8e6ac9db63d8acd4e1da627e1ffffb2eb8a9b138"
+    },
+    {
+      "number": 323,
+      "title": "Add javadoc publishing",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/323",
+      "updated_at": "2023-07-31T18:18:59Z",
+      "merged_at": null,
+      "base": "1.20",
+      "head": "1.20",
+      "head_sha": "abbc92af8d2484d2bf6d6fa96ee4d3226e96d472"
+    },
+    {
+      "number": 321,
+      "title": "Static Resources API",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/321",
+      "updated_at": "2024-02-03T03:55:25Z",
+      "merged_at": null,
+      "base": "1.20.2",
+      "head": "feature/static-resources",
+      "head_sha": "20209947ef04f02923e4ac626b35155775a198a2"
+    },
+    {
+      "number": 316,
+      "title": "Make error logging better for bad pack.mcmeta files in mods.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/316",
+      "updated_at": "2023-07-01T18:47:09Z",
+      "merged_at": "2023-07-01T18:47:09Z",
+      "base": "1.20",
+      "head": "fix/resource_loader/better_pack_meta_logging",
+      "head_sha": "7249dd264e5b55cb3f5e5ae3034758737a6ae772"
+    },
+    {
+      "number": 313,
+      "title": "Deprecate equipment slot providers",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/313",
+      "updated_at": "2023-07-30T17:45:14Z",
+      "merged_at": null,
+      "base": "1.20",
+      "head": "deprecation/equippable_stuff",
+      "head_sha": "fc092084b1bf83a929b7ac606221be20fbda4934"
+    },
+    {
+      "number": 311,
+      "title": "chat api improvements for probably after 1.20 because i took too long",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/311",
+      "updated_at": "2024-07-30T19:52:14Z",
+      "merged_at": null,
+      "base": "1.20",
+      "head": "1.20",
+      "head_sha": "c027cedb49b71469387dae2cd27ef4523697ccba"
+    },
+    {
+      "number": 310,
+      "title": "Refactor resource reloader events to be more flexible.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/310",
+      "updated_at": "2023-06-07T18:37:56Z",
+      "merged_at": "2023-06-07T18:37:56Z",
+      "base": "1.20",
+      "head": "refactor/resource_loader/events_again",
+      "head_sha": "bd9febfca6338eafe347bd5c3240676a0106d63e"
+    },
+    {
+      "number": 307,
+      "title": "Add TAWs for non-public vanilla item constructors (v2)",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/307",
+      "updated_at": "2023-05-27T14:20:42Z",
+      "merged_at": "2023-05-27T14:20:41Z",
+      "base": "1.19.4",
+      "head": "feature/item_extensions_aw_2",
+      "head_sha": "ba98ea2ef6a0d4d70fa699b549081bbe2f8cd391"
+    },
+    {
+      "number": 306,
+      "title": "Add TAWs for non-public vanilla item constructors (v2)",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/306",
+      "updated_at": "2023-05-15T18:37:01Z",
+      "merged_at": null,
+      "base": "1.19.4",
+      "head": "feature/item_extensions_aw_2",
+      "head_sha": "c3cf181bbbd2723eccb7cbc1d99a7500f8049a5d"
+    },
+    {
+      "number": 298,
+      "title": "Registry Sync Improvements, Round 2: Sync Harder",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/298",
+      "updated_at": "2023-05-27T14:44:55Z",
+      "merged_at": "2023-05-27T14:44:55Z",
+      "base": "1.19.4",
+      "head": "reg_and_sync_v3",
+      "head_sha": "a33a19aeb2ee898b3cb0859f649dcc03a884a772"
+    },
+    {
+      "number": 295,
+      "title": "Set the default mixin priority to `500`.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/295",
+      "updated_at": "2024-05-29T02:44:56Z",
+      "merged_at": null,
+      "base": "1.19.4",
+      "head": "add-priorities",
+      "head_sha": "bcbf90212fe89761408f3c8c98eda68e463163b5"
+    },
+    {
+      "number": 294,
+      "title": "Add JBR setup guide to CONVENTIONS.md",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/294",
+      "updated_at": "2023-07-19T03:50:34Z",
+      "merged_at": null,
+      "base": "1.19.4",
+      "head": "feature/jbr-guide",
+      "head_sha": "51d217b592d497655dd5096d685e07168888787e"
+    },
+    {
+      "number": 293,
+      "title": "Extended Entity Spawn Data API: Take 2",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/293",
+      "updated_at": "2023-05-20T01:24:35Z",
+      "merged_at": "2023-05-20T01:24:35Z",
+      "base": "1.19.4",
+      "head": "custom-spawn-data",
+      "head_sha": "d9e7a8ee6c845b41355cbcc9108f2745ea79ebaf"
+    },
+    {
+      "number": 291,
+      "title": "Enchantment api",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/291",
+      "updated_at": "2026-04-25T09:05:04Z",
+      "merged_at": null,
+      "base": "1.19.4",
+      "head": "enchantment-api",
+      "head_sha": "a48e0ff91606cab19d46d8fa3d97f93fcdcb253a"
+    },
+    {
+      "number": 286,
+      "title": "Refactor Quilt Screen API in order to fit 1.19.4",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/286",
+      "updated_at": "2023-03-14T03:04:10Z",
+      "merged_at": "2023-03-14T03:04:04Z",
+      "base": "1.19.4",
+      "head": "refactor/screen_api_init_events",
+      "head_sha": "6e3ec0e7096ed98594931fdbd5e185beae2a0faa"
+    },
+    {
+      "number": 284,
+      "title": "Update to 1.19.4-rc2",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/284",
+      "updated_at": "2023-07-31T18:19:04Z",
+      "merged_at": "2023-03-11T00:31:31Z",
+      "base": "1.19.4",
+      "head": "ededed",
+      "head_sha": "35c5ef34dd89fc6f7faacbbe451e959efe8bf8d4"
+    },
+    {
+      "number": 280,
+      "title": "Rename and refactor Quilt POI to Point of Interest/POI API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/280",
+      "updated_at": "2023-03-10T22:01:02Z",
+      "merged_at": "2023-03-10T22:00:50Z",
+      "base": "1.19.4",
+      "head": "refactor/fix_poi_package_name",
+      "head_sha": "a1743065a4a6f8165da799733cb57e06586631ea"
+    },
+    {
+      "number": 278,
+      "title": "Add dynamic registry manager references to Recipe API.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/278",
+      "updated_at": "2023-03-05T18:32:10Z",
+      "merged_at": "2023-03-05T18:32:09Z",
+      "base": "1.19.4",
+      "head": "feature/dynamic_recipe",
+      "head_sha": "d373c5af9ca9313e091ffc3d2affa091acd0aa27"
+    },
+    {
+      "number": 277,
+      "title": "Rename Quilt Item Extension to Quilt Item Extensions",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/277",
+      "updated_at": "2023-03-14T16:15:47Z",
+      "merged_at": "2023-03-14T16:15:46Z",
+      "base": "1.19.4",
+      "head": "refactor/plural_item_extensions",
+      "head_sha": "386972359110edddfba9db1263db110eef92c22e"
+    },
+    {
+      "number": 276,
+      "title": "Optimize build times with Quilt Loom 1.1 and by enabling parallel work",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/276",
+      "updated_at": "2023-03-04T00:23:45Z",
+      "merged_at": "2023-03-04T00:23:39Z",
+      "base": "1.19.4",
+      "head": "optimization-work",
+      "head_sha": "45843dad9c95a6e51c5628ebb8ce0d412ef1fe1c"
+    },
+    {
+      "number": 275,
+      "title": "Update to pre3",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/275",
+      "updated_at": "2023-07-31T18:19:17Z",
+      "merged_at": "2023-03-03T22:39:30Z",
+      "base": "1.19.4",
+      "head": "1.19.4",
+      "head_sha": "e1e77f89959e983ac9b26c171b4385e1a9f3bf54"
+    },
+    {
+      "number": 274,
+      "title": "Initial feature flags API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/274",
+      "updated_at": "2026-04-25T09:05:04Z",
+      "merged_at": null,
+      "base": "1.19.3",
+      "head": "feature-flags",
+      "head_sha": "7b2f16d3d35918cdd99ca1200f2e2671e6ff9345"
+    },
+    {
+      "number": 273,
+      "title": "Update to 1.19.4 branch to pre2",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/273",
+      "updated_at": "2023-03-01T23:01:49Z",
+      "merged_at": "2023-03-01T23:01:49Z",
+      "base": "1.19.4",
+      "head": "1.19.4",
+      "head_sha": "d11f8aac75d4636e386ed76168776e6b3daaf8e6"
+    },
+    {
+      "number": 272,
+      "title": "Add icon to chat api and fix some bugs",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/272",
+      "updated_at": "2023-03-08T02:14:46Z",
+      "merged_at": "2023-03-08T02:14:46Z",
+      "base": "1.19.3",
+      "head": "fix-chat-api",
+      "head_sha": "ca0f1e927625b4a87083ca0227cde93e18b085ec"
+    },
+    {
+      "number": 271,
+      "title": "Add a dynamic registry registration API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/271",
+      "updated_at": "2023-04-26T17:15:11Z",
+      "merged_at": "2023-04-26T17:15:11Z",
+      "base": "1.19.4",
+      "head": "feature/dynamic-registry-registration",
+      "head_sha": "2e2732e92535fddc2d7355ea775f64ad729c080d"
+    },
+    {
+      "number": 270,
+      "title": "Flatten resource packs at runtime.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/270",
+      "updated_at": "2023-02-22T22:21:49Z",
+      "merged_at": "2023-02-22T22:21:48Z",
+      "base": "1.19.3",
+      "head": "feature/resource_loader/flatten_packs",
+      "head_sha": "d51ae829d1eaf3db8d49dedf09299b6d453f26ad"
+    },
+    {
+      "number": 269,
+      "title": "Fix several test subcommands.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/269",
+      "updated_at": "2023-02-18T01:52:12Z",
+      "merged_at": "2023-02-18T01:52:11Z",
+      "base": "1.19.3",
+      "head": "fix/test_command",
+      "head_sha": "9e08a5d4879b43c791cc29f3c0953ac6170da483"
+    },
+    {
+      "number": 264,
+      "title": "API for datapackable event callbacks (and datapackable surface rule modifications as an example usage)",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/264",
+      "updated_at": "2023-05-07T21:29:57Z",
+      "merged_at": "2023-05-05T13:43:50Z",
+      "base": "1.19.4",
+      "head": "datapack-callbacks",
+      "head_sha": "a7c13c6e5c57c08b98f578edd978c942600ca22b"
+    },
+    {
+      "number": 262,
+      "title": "Remove mentions of subteams in accordance with RFC 89",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/262",
+      "updated_at": "2023-07-31T18:19:17Z",
+      "merged_at": "2023-03-01T15:43:32Z",
+      "base": "1.19.3",
+      "head": "delete-subteams-lol",
+      "head_sha": "56712627cfe4440a098c6711c7fea55dca1a0d13"
+    },
+    {
+      "number": 261,
+      "title": "Remove Unneccessary Brackets",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/261",
+      "updated_at": "2023-02-13T17:57:36Z",
+      "merged_at": null,
+      "base": "1.18",
+      "head": "patch-1",
+      "head_sha": "5f6978a5d88d2f443855c89209af2410761edcf9"
+    },
+    {
+      "number": 260,
+      "title": "Add REA filters",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/260",
+      "updated_at": "2024-09-20T18:36:05Z",
+      "merged_at": null,
+      "base": "1.21",
+      "head": "rea-filters",
+      "head_sha": "c8e05fbe16d52e2daf7df8d80743726060f57167"
+    },
+    {
+      "number": 259,
+      "title": "Add TAWs for non-public vanilla item constructors",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/259",
+      "updated_at": "2023-05-15T23:06:39Z",
+      "merged_at": null,
+      "base": "1.19.3",
+      "head": "feature/item-extensions-aw",
+      "head_sha": "3d0b2584c9c2430b18f15e8690511d848b18623d"
+    },
+    {
+      "number": 258,
+      "title": "Armor Rendering Registry: Render Layers",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/258",
+      "updated_at": "2023-04-21T07:54:33Z",
+      "merged_at": "2023-04-21T04:34:12Z",
+      "base": "1.19.4",
+      "head": "feature/armor-render-layers",
+      "head_sha": "5b96aa1326512f4188022a2d6b2738c037fceb70"
+    },
+    {
+      "number": 257,
+      "title": "FallbackArmorTextureProvider: fix path",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/257",
+      "updated_at": "2023-01-28T09:20:09Z",
+      "merged_at": "2023-01-28T00:44:30Z",
+      "base": "1.19.3",
+      "head": "fix/armor-textures",
+      "head_sha": "fbcdbc11fca3619652b7a34eae469c4675842eac"
+    },
+    {
+      "number": 253,
+      "title": "Fix crash with a bunch of mods that add TrackedDataHandlers",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/253",
+      "updated_at": "2023-02-13T17:58:04Z",
+      "merged_at": "2023-01-22T22:43:21Z",
+      "base": "1.19.3",
+      "head": "fix-entity-networking",
+      "head_sha": "f84c804568a1ee974dd65aee3c2438ab18e04fbf"
+    },
+    {
+      "number": 250,
+      "title": "Add a chat API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/250",
+      "updated_at": "2023-01-22T22:45:48Z",
+      "merged_at": "2023-01-22T22:45:47Z",
+      "base": "1.19.3",
+      "head": "1.19.3",
+      "head_sha": "e5ae9fcde18e290c3e50ac5e09dccf04ae4e41fd"
+    },
+    {
+      "number": 248,
+      "title": "Bump mappings to version 16",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/248",
+      "updated_at": "2023-02-13T17:58:06Z",
+      "merged_at": "2023-01-10T21:08:45Z",
+      "base": "1.19.3",
+      "head": "mappings-jump",
+      "head_sha": "1c8822edab5b47232f8bc6aa6bef1c2b00a49e42"
+    },
+    {
+      "number": 247,
+      "title": "Apply knockback resistance from custom armor materials",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/247",
+      "updated_at": "2023-04-21T04:33:56Z",
+      "merged_at": "2023-04-21T04:33:55Z",
+      "base": "1.19.4",
+      "head": "armor-knockback-res",
+      "head_sha": "7b82fdc5d4918d6a8d490cb0372d72d057be7d9e"
+    },
+    {
+      "number": 246,
+      "title": "After entity start tracking event (1.19.2)",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/246",
+      "updated_at": "2023-06-23T12:49:32Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "after-entity-start-tracking-event-1.19",
+      "head_sha": "317d0f1b1a5a196a0002d382bc34a47de0e9586b"
+    },
+    {
+      "number": 245,
+      "title": "After entity start tracking event (1.19.3)",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/245",
+      "updated_at": "2023-03-09T19:15:13Z",
+      "merged_at": "2023-03-09T19:15:12Z",
+      "base": "1.19.3",
+      "head": "after-entity-start-tracking-event",
+      "head_sha": "eee45de2649278bfbe69e9966eafee4f24ff74d0"
+    },
+    {
+      "number": 244,
+      "title": "Resource Loader - Better Activation Type, NIO-resource pack creation methods, and fixes",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/244",
+      "updated_at": "2023-01-05T14:25:34Z",
+      "merged_at": "2023-01-05T14:25:34Z",
+      "base": "1.19",
+      "head": "feature/resource_loader/better_activation_type_and_fixes",
+      "head_sha": "707324522a283ccedea75194a02f6207e42405dd"
+    },
+    {
+      "number": 241,
+      "title": "Revise PR policy and conventions: Round 2",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/241",
+      "updated_at": "2023-01-07T17:41:37Z",
+      "merged_at": "2023-01-07T17:41:33Z",
+      "base": "1.19",
+      "head": "update-pr-policy",
+      "head_sha": "c34ba58dcae426f99c92f0f627d1a8c5bec906bf"
+    },
+    {
+      "number": 236,
+      "title": "Overhaul Enchanting Booster API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/236",
+      "updated_at": "2023-01-02T16:10:33Z",
+      "merged_at": "2023-01-02T16:10:32Z",
+      "base": "1.19.3",
+      "head": "better_bookshelf_levels",
+      "head_sha": "ee5ae210de041231f8929792662fe3f4f964a486"
+    },
+    {
+      "number": 231,
+      "title": "Switch to using loader.api.CachedFileSystem rather than loader internals.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/231",
+      "updated_at": "2023-01-06T19:47:20Z",
+      "merged_at": "2023-01-06T19:47:20Z",
+      "base": "1.19.3",
+      "head": "alexiil-cached-fs",
+      "head_sha": "2c4a766b0406fae97c640d62470c06082d546f0b"
+    },
+    {
+      "number": 230,
+      "title": "Debug Renderer API",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/230",
+      "updated_at": "2024-08-24T06:46:27Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "debug-renderers",
+      "head_sha": "c4725577b989ef146db28028be19ed0c652eef36"
+    },
+    {
+      "number": 229,
+      "title": "Properly load default language entries from mods and Minecraft.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/229",
+      "updated_at": "2022-12-07T17:19:40Z",
+      "merged_at": "2022-12-07T17:19:40Z",
+      "base": "1.19",
+      "head": "feature/resource_loader/server_default_language",
+      "head_sha": "b12af08a5548059b090276c1adc0e55211761940"
+    },
+    {
+      "number": 228,
+      "title": "Fix ItemColors not being rebuilt on registry sync.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/228",
+      "updated_at": "2023-05-07T01:59:38Z",
+      "merged_at": "2022-12-04T21:04:43Z",
+      "base": "1.19",
+      "head": "pr/registry/item-color-sync-fix",
+      "head_sha": "1ce977185671aa3149763964d70a7cdd000d1793"
+    },
+    {
+      "number": 227,
+      "title": "Fix typo in RegistrySync that sends and receives RESTORE for APPLY.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/227",
+      "updated_at": "2023-05-07T01:59:38Z",
+      "merged_at": "2022-12-04T21:12:12Z",
+      "base": "1.19",
+      "head": "pr/registry/typo-fix",
+      "head_sha": "c118653e7c35c360206f1c03d5c61cc65e2bd239"
+    },
+    {
+      "number": 226,
+      "title": "Game Test API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/226",
+      "updated_at": "2023-02-13T17:58:06Z",
+      "merged_at": "2023-02-07T20:36:52Z",
+      "base": "1.19.3",
+      "head": "feature/game_test",
+      "head_sha": "def5c1ce8cd1f073796759fc7a82a6b4561db7ec"
+    },
+    {
+      "number": 222,
+      "title": "Change Multipart Entity API's \"rotate\" methods to work as intended",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/222",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": "2022-12-04T04:03:37Z",
+      "base": "1.19",
+      "head": "1.19",
+      "head_sha": "6af9c9f3b0cf45e3379b60c97ba5ee563dd9e471"
+    },
+    {
+      "number": 219,
+      "title": "Pass decrement `amount` value through to recipe remainder handler",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/219",
+      "updated_at": "2022-12-04T04:02:48Z",
+      "merged_at": "2022-12-04T04:02:48Z",
+      "base": "1.19",
+      "head": "fix/recipe-remainder-output-handle-amount",
+      "head_sha": "4525d560cac87f88a23cb2a8fd80d8270362a408"
+    },
+    {
+      "number": 216,
+      "title": "Port QSL to 1.19.3-pre3, bring in 1.19.2 changes",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/216",
+      "updated_at": "2023-02-13T17:58:06Z",
+      "merged_at": "2022-11-30T02:56:55Z",
+      "base": "1.19.3",
+      "head": "1.19.3-port-shenanigans",
+      "head_sha": "29b07d8ace845eeb553fabb7856efeabcff17ca2"
+    },
+    {
+      "number": 213,
+      "title": "API for adding Entity-renaming DataFixes",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/213",
+      "updated_at": "2022-12-05T21:45:33Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "patch-1",
+      "head_sha": "c64593db1cf40b1f93c79d2328d3c4676957217e"
+    },
+    {
+      "number": 212,
+      "title": "Add API for deriving tag keys using different types",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/212",
+      "updated_at": "2023-02-13T17:58:05Z",
+      "merged_at": "2022-11-13T15:30:20Z",
+      "base": "1.19",
+      "head": "ennui/tag_key_derivation",
+      "head_sha": "95859acb5770d16d50cab51307c7d1c0cbd947f3"
+    },
+    {
+      "number": 211,
+      "title": "Better dynamic registries setup event",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/211",
+      "updated_at": "2023-02-13T17:57:38Z",
+      "merged_at": "2022-11-02T18:00:36Z",
+      "base": "1.19.3",
+      "head": "feature/better_dynamic_registries_setup_event",
+      "head_sha": "741445c1c0edfd8bde2f7fa47386ca06582a1681"
+    },
+    {
+      "number": 209,
+      "title": "Port of the surface rules API to 22w43a",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/209",
+      "updated_at": "2023-02-13T17:57:38Z",
+      "merged_at": "2022-10-30T15:54:08Z",
+      "base": "1.19.3",
+      "head": "port/1.19.3/surface_rules",
+      "head_sha": "5b44e67d123380e5a339bd375cba4929698318c2"
+    },
+    {
+      "number": 208,
+      "title": "Update entity library to 1.19.3 and make SimpleRegistry fill references early",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/208",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": "2022-10-29T16:16:10Z",
+      "base": "1.19.3",
+      "head": "1.19.3",
+      "head_sha": "8fba193b17d6df662e52ada3b18e8f894e52f3ca"
+    },
+    {
+      "number": 207,
+      "title": "Port some 1.19.3 modules",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/207",
+      "updated_at": "2023-02-13T17:58:05Z",
+      "merged_at": "2022-10-28T16:54:16Z",
+      "base": "1.19.3",
+      "head": "1.19.3",
+      "head_sha": "3c1fff59fd52b8e6a327d80e7f22c19a7a55af43"
+    },
+    {
+      "number": 206,
+      "title": "Signal Channels",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/206",
+      "updated_at": "2022-10-31T18:40:37Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "dev/signal_channel",
+      "head_sha": "0bba93b2415d038047bed8269da9ee101d46be3c"
+    },
+    {
+      "number": 205,
+      "title": "Registry Entry Attachment: verify entry is registered",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/205",
+      "updated_at": "2023-02-13T17:58:05Z",
+      "merged_at": "2022-10-19T01:10:05Z",
+      "base": "1.19",
+      "head": "fix/rea-verify-registered",
+      "head_sha": "2cbebf84fc64437c9c13c0215d94c04e0596dd30"
+    },
+    {
+      "number": 204,
+      "title": "Revert \"Registry Entry Attachment: verify entry is registered\"",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/204",
+      "updated_at": "2023-02-13T17:58:05Z",
+      "merged_at": "2022-10-16T16:06:35Z",
+      "base": "1.19",
+      "head": "revert-194-fix/rea-verify-registered",
+      "head_sha": "9c9477a8ad64814496da8131ea5c94df9114c613"
+    },
+    {
+      "number": 203,
+      "title": "Update GitHub Actions + two extra libraries.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/203",
+      "updated_at": "2022-10-26T18:45:24Z",
+      "merged_at": "2022-10-26T18:45:24Z",
+      "base": "1.19",
+      "head": "1.19",
+      "head_sha": "078f16b2232049ae7c90cb94a352ea9c400265c5"
+    },
+    {
+      "number": 202,
+      "title": "Use QuiltLoader.createModTable instead of manually generating the mod list",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/202",
+      "updated_at": "2022-10-16T16:08:00Z",
+      "merged_at": "2022-10-16T16:08:00Z",
+      "base": "1.19",
+      "head": "1.19-mod-table",
+      "head_sha": "7fc1d21bc0c011d51f0677c05a72cbd05ae6cf04"
+    },
+    {
+      "number": 201,
+      "title": "Entity Tick Events",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/201",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": "2022-12-05T20:30:05Z",
+      "base": "1.19",
+      "head": "entity-tick-events",
+      "head_sha": "26a3bf11ca0b261e37bcf1f01e4f7d1c97a42dea"
+    },
+    {
+      "number": 200,
+      "title": "Custom ItemGroup Icon Renderers",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/200",
+      "updated_at": "2022-12-04T11:10:13Z",
+      "merged_at": "2022-11-13T15:30:11Z",
+      "base": "1.19",
+      "head": "feature/item_group/icon_texture",
+      "head_sha": "9366920570ad09cf6add1d3d7fe17d516aae6bed"
+    },
+    {
+      "number": 199,
+      "title": "More flexible ItemGroup addition API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/199",
+      "updated_at": "2022-10-19T01:11:46Z",
+      "merged_at": "2022-10-19T00:48:55Z",
+      "base": "1.19",
+      "head": "itemgroup-changes",
+      "head_sha": "370778565ad31e8f05d27eb21859eb5c86b84306"
+    },
+    {
+      "number": 198,
+      "title": "Add Finnish translations for registry and command",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/198",
+      "updated_at": "2022-10-11T01:04:04Z",
+      "merged_at": "2022-10-11T01:04:04Z",
+      "base": "1.19",
+      "head": "translation/finnish-1",
+      "head_sha": "132ff5b1aff9e6b8f7b65519f9901398fb280104"
+    },
+    {
+      "number": 195,
+      "title": "Revise PR policy and conventions",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/195",
+      "updated_at": "2022-10-26T18:35:43Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "update-pr-policy",
+      "head_sha": "a75e207f4a9c1cfa64e78e3273530a58263b6353"
+    },
+    {
+      "number": 194,
+      "title": "Registry Entry Attachment: verify entry is registered",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/194",
+      "updated_at": "2023-02-13T17:58:05Z",
+      "merged_at": "2022-10-16T16:05:22Z",
+      "base": "1.19",
+      "head": "fix/rea-verify-registered",
+      "head_sha": "c855224a7a1a461147924cf1eff01bef0eae8547"
+    },
+    {
+      "number": 192,
+      "title": "Entity tick events",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/192",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "entity-tick-event",
+      "head_sha": "3b561b508d7c2d82c24896376845f1ae49878ba7"
+    },
+    {
+      "number": 191,
+      "title": "Virtual Resource Pack API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/191",
+      "updated_at": "2023-02-13T17:58:04Z",
+      "merged_at": "2022-09-28T21:36:24Z",
+      "base": "1.19",
+      "head": "feature/resource_loader/virtual",
+      "head_sha": "7d3c479d01d1c7d3ad9bae38f9205cd559ed8297"
+    },
+    {
+      "number": 190,
+      "title": "Rename registry_entry_attachments to registry_entry_attachment",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/190",
+      "updated_at": "2023-02-13T17:58:04Z",
+      "merged_at": "2022-09-12T19:00:55Z",
+      "base": "1.19",
+      "head": "fix/rea-rename",
+      "head_sha": "3b650fe6477d32c6e604234455ce1dfa030c1bde"
+    },
+    {
+      "number": 189,
+      "title": "Custom Entity Selector Options API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/189",
+      "updated_at": "2022-11-13T15:44:02Z",
+      "merged_at": "2022-11-13T15:44:01Z",
+      "base": "1.19",
+      "head": "entity-selector-options",
+      "head_sha": "0fe67a487acc53d1bfca08e80dbfc601c483d204"
+    },
+    {
+      "number": 188,
+      "title": "Fix REA syncing too early",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/188",
+      "updated_at": "2023-02-13T17:58:04Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "fix/rea-sync-early",
+      "head_sha": "5ca7f4fbe545e17b76e6c9ae6ecaac9b7eba370d"
+    },
+    {
+      "number": 187,
+      "title": "Status Effects API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/187",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": "2022-11-13T15:25:55Z",
+      "base": "1.19",
+      "head": "feature/status-effects",
+      "head_sha": "380b837f55a20765464bbd2492ea7146e77b2892"
+    },
+    {
+      "number": 185,
+      "title": "Quilt Registry Builder",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/185",
+      "updated_at": "2023-07-19T03:50:33Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "feature/registry-builder",
+      "head_sha": "9250401e131216ad532c219c7b865346f451a5dc"
+    },
+    {
+      "number": 184,
+      "title": "Surface Rule API improvements",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/184",
+      "updated_at": "2023-02-13T17:57:38Z",
+      "merged_at": "2022-09-17T15:35:24Z",
+      "base": "1.19",
+      "head": "feature/reloadable_surface_rules",
+      "head_sha": "51bd153058e80b6faa3e62a8479a1373865378b3"
+    },
+    {
+      "number": 183,
+      "title": "Initial implementation of Entity Interaction Events",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/183",
+      "updated_at": "2023-02-13T17:58:02Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "1.19",
+      "head_sha": "9a57c844a7371c112fea5f98ee44c5ccb7b7e930"
+    },
+    {
+      "number": 182,
+      "title": "Item Interaction Events",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/182",
+      "updated_at": "2023-07-19T03:50:33Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "feature/item-interaction-events",
+      "head_sha": "3aaa75d5ead5af1948c555cd81fecbff3dc32480"
+    },
+    {
+      "number": 181,
+      "title": "Ignite block event",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/181",
+      "updated_at": "2022-08-22T15:30:04Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "feature/block-ignite",
+      "head_sha": "0d5f0a564e7f6c93420ae450addd4ee866f9a910"
+    },
+    {
+      "number": 180,
+      "title": "NetworkCodecs",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/180",
+      "updated_at": "2024-04-22T15:47:23Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "network-codecs",
+      "head_sha": "fc1fd1462f8db2b3aa444ce74f8068e4a88d2ca0"
+    },
+    {
+      "number": 179,
+      "title": "NetworkChannels.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/179",
+      "updated_at": "2024-04-22T15:46:51Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "network-channels",
+      "head_sha": "6fbb2c910ce4cee28b6cf3f88c12a487ade2cb5f"
+    },
+    {
+      "number": 178,
+      "title": "Custom Entity Spawn Data API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/178",
+      "updated_at": "2023-04-10T01:47:58Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "1.19_custom-entity-spawn-data",
+      "head_sha": "656f0d71effb5b5f62c7ce4c43d17688711ec1ed"
+    },
+    {
+      "number": 176,
+      "title": "Add the ability to set boolean block settings values directly",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/176",
+      "updated_at": "2022-08-28T16:06:09Z",
+      "merged_at": "2022-08-28T16:06:09Z",
+      "base": "1.19",
+      "head": "feature/more-block-settings-methods",
+      "head_sha": "64730ab439410e57db583ae19b08991b52899d78"
+    },
+    {
+      "number": 175,
+      "title": "Make TrackedDataHandler registration use registry",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/175",
+      "updated_at": "2023-02-13T17:58:02Z",
+      "merged_at": "2022-10-08T17:32:08Z",
+      "base": "1.19",
+      "head": "tracked_data_registry",
+      "head_sha": "d71e2d46c472c475e81275de9e29126c8849a76b"
+    },
+    {
+      "number": 174,
+      "title": "Update Armor Rendering to Work in Progress",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/174",
+      "updated_at": "2022-08-22T14:14:54Z",
+      "merged_at": "2022-08-21T16:00:59Z",
+      "base": "1.19",
+      "head": "fix/update-armor-rendering-legend",
+      "head_sha": "f533d8113234f183218df577f37d0631e707b2a9"
+    },
+    {
+      "number": 173,
+      "title": "Mark Armor Rendering as WIP",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/173",
+      "updated_at": "2022-10-11T15:58:38Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "Leo40Git/update-legend-armor",
+      "head_sha": "3897355862828e1c2d17f27a27ddba6744f5f702"
+    },
+    {
+      "number": 172,
+      "title": "Enchanting Boosters Content Registry",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/172",
+      "updated_at": "2022-12-04T11:11:05Z",
+      "merged_at": "2022-11-27T18:15:46Z",
+      "base": "1.19",
+      "head": "feature/enchantment_power",
+      "head_sha": "281a4e53be310e4df9276b0e2a2d6e70a013b230"
+    },
+    {
+      "number": 171,
+      "title": "DataBreaker compatibility 2: NPE boogaloo",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/171",
+      "updated_at": "2022-08-28T16:08:48Z",
+      "merged_at": "2022-08-28T15:57:59Z",
+      "base": "1.19",
+      "head": "fix/databreaker-compat-2",
+      "head_sha": "f7a89e981d40bfa560e0ede27f66a55b37e5010e"
+    },
+    {
+      "number": 170,
+      "title": "REA: Value mirroring system",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/170",
+      "updated_at": "2023-02-13T17:58:04Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "feature/rea-mirror",
+      "head_sha": "a64eb4f08b0f99efbc2770fcb64a295ab935ac36"
+    },
+    {
+      "number": 168,
+      "title": "Fix brigadier argument types being detected as modded",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/168",
+      "updated_at": "2022-08-16T15:09:38Z",
+      "merged_at": "2022-08-16T15:09:38Z",
+      "base": "1.19",
+      "head": "1.19",
+      "head_sha": "d0d094da210e96f38a4dc699edd3aae993e63c0e"
+    },
+    {
+      "number": 167,
+      "title": "Fix DataBreaker compatibility",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/167",
+      "updated_at": "2022-08-18T10:01:03Z",
+      "merged_at": "2022-08-16T17:57:19Z",
+      "base": "1.19",
+      "head": "fix/databreaker-compat",
+      "head_sha": "106e2dc13ead33eafdead9147c239e35eede77a5"
+    },
+    {
+      "number": 166,
+      "title": "Armor Rendering Registry",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/166",
+      "updated_at": "2023-02-13T17:58:06Z",
+      "merged_at": "2023-01-25T22:53:07Z",
+      "base": "1.19",
+      "head": "feature/armor-rendering",
+      "head_sha": "6bc9447cde304f653fcfdceb1c381becc5be0728"
+    },
+    {
+      "number": 165,
+      "title": "[REA] Add optional entries to simple format",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/165",
+      "updated_at": "2023-02-13T17:58:04Z",
+      "merged_at": "2022-08-22T13:16:55Z",
+      "base": "1.19",
+      "head": "feature/rea-optional",
+      "head_sha": "7c6f6e5833581fd0d0cba819a8a16233dc037d5d"
+    },
+    {
+      "number": 164,
+      "title": "Expose Rendering for EntityParts",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/164",
+      "updated_at": "2023-04-04T04:13:08Z",
+      "merged_at": "2022-09-14T19:30:07Z",
+      "base": "1.19",
+      "head": "multipart-entity",
+      "head_sha": "ef62dccc322b3112b1ec5a3302fb032eebb1a3fa"
+    },
+    {
+      "number": 163,
+      "title": "Properly support fuel times greater than 32,767",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/163",
+      "updated_at": "2022-08-12T01:19:33Z",
+      "merged_at": "2022-08-12T01:19:33Z",
+      "base": "1.19",
+      "head": "patch-1",
+      "head_sha": "31b3dfea862bb35c863e1dec4d9a044e0b1fd876"
+    },
+    {
+      "number": 161,
+      "title": "Brewing recipes",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/161",
+      "updated_at": "2026-04-25T09:05:04Z",
+      "merged_at": null,
+      "base": "1.19.4",
+      "head": "brewing-recipes",
+      "head_sha": "ce54b86dd0c26e543aa477f39c6e26325881e72e"
+    },
+    {
+      "number": 160,
+      "title": "Fluid Api",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/160",
+      "updated_at": "2022-10-29T18:28:10Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "1.19",
+      "head_sha": "53328bc16cf8e849f6d7cfb67ce49ffe1b0c2aa7"
+    },
+    {
+      "number": 159,
+      "title": "Trident Api",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/159",
+      "updated_at": "2022-10-18T05:49:26Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "trident-api",
+      "head_sha": "05c11a381e972c35f74f7ee3df506772114db94d"
+    },
+    {
+      "number": 158,
+      "title": "Recipe Remainder API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/158",
+      "updated_at": "2023-04-04T04:13:01Z",
+      "merged_at": "2022-10-08T16:52:27Z",
+      "base": "1.19",
+      "head": "recipe-remainder-api",
+      "head_sha": "83ad373915d78d5558cadd34ab22efc9e091bb1a"
+    },
+    {
+      "number": 155,
+      "title": "Better ordering of resource reloaders",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/155",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": "2022-08-04T16:22:59Z",
+      "base": "1.19",
+      "head": "feature/ordered_resource_reloaders",
+      "head_sha": "608c794dd9349a85a11ecb6dbbca4d6beb483906"
+    },
+    {
+      "number": 154,
+      "title": "Maybe?",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/154",
+      "updated_at": "2022-08-06T15:56:11Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "maybe",
+      "head_sha": "1c6da89df3bb3f4ac6d5e8f338c21e2a0ebf01e8"
+    },
+    {
+      "number": 153,
+      "title": "Fix ModResourcePackUtil mishandling special characters.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/153",
+      "updated_at": "2022-12-04T11:11:16Z",
+      "merged_at": "2022-07-23T05:00:30Z",
+      "base": "1.19",
+      "head": "fix/resource_loader/mrpu_special_chars",
+      "head_sha": "80ba92b0efa8b4853199fd4ab43c0178bf072c82"
+    },
+    {
+      "number": 152,
+      "title": "Item Rendering Extensions",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/152",
+      "updated_at": "2022-10-02T00:19:19Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "feature/item-rendering",
+      "head_sha": "8c3f56971af78fb6e918873d96ef623141b97d2b"
+    },
+    {
+      "number": 151,
+      "title": "RegistryEntryAttachment: add remove methods",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/151",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": "2022-07-14T18:06:39Z",
+      "base": "1.19",
+      "head": "feature/rea-remove",
+      "head_sha": "d1d8534ee266efe649dfce6af3339a12b024d432"
+    },
+    {
+      "number": 150,
+      "title": "DataFixerUpper module",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/150",
+      "updated_at": "2022-08-16T10:58:48Z",
+      "merged_at": "2022-08-10T13:35:31Z",
+      "base": "1.19",
+      "head": "feature/dfu",
+      "head_sha": "930196a627c428d3ef50c532ccd01063688b9938"
+    },
+    {
+      "number": 149,
+      "title": "Multipart Entity Module",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/149",
+      "updated_at": "2023-04-04T04:13:26Z",
+      "merged_at": "2022-08-03T20:31:26Z",
+      "base": "1.19",
+      "head": "1.19+multipart-entity",
+      "head_sha": "ebde3bf6b2d03ab9b255145fb7aa8ff96960d634"
+    },
+    {
+      "number": 148,
+      "title": "Quilt Surface Rule API ",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/148",
+      "updated_at": "2023-02-13T17:57:37Z",
+      "merged_at": "2022-07-31T21:26:19Z",
+      "base": "1.19",
+      "head": "surface-1.19",
+      "head_sha": "e135c0253582dcbaf9be784793b360994de852e6"
+    },
+    {
+      "number": 147,
+      "title": "`EnumArgumentType`: remove unnecessary constraint",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/147",
+      "updated_at": "2022-07-13T12:17:40Z",
+      "merged_at": "2022-07-08T21:48:48Z",
+      "base": "1.19",
+      "head": "fix/enumargtype-weaken-generic",
+      "head_sha": "1c0b516aa763c4b69d67270d76efc6b383acf523"
+    },
+    {
+      "number": 146,
+      "title": "Component API Implementation",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/146",
+      "updated_at": "2024-05-10T10:36:45Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "1.19",
+      "head_sha": "541ef90b3430c4f979e2e21105be63351bde6b06"
+    },
+    {
+      "number": 145,
+      "title": "Data driven models and animations",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/145",
+      "updated_at": "2023-06-18T18:12:35Z",
+      "merged_at": null,
+      "base": "1.20",
+      "head": "data-driven-models",
+      "head_sha": "7e43a07fcb702c185f83ab0898cc9a019b555cba"
+    },
+    {
+      "number": 144,
+      "title": "[REA] Fix reloader never running",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/144",
+      "updated_at": "2023-02-13T17:58:02Z",
+      "merged_at": "2022-06-25T06:23:01Z",
+      "base": "1.19",
+      "head": "rea/fix-reloader",
+      "head_sha": "47ea1b6425d4fb45208ecc1ed5a81f42e818d12d"
+    },
+    {
+      "number": 143,
+      "title": "Block Content Registries & Unified Iterator for REA",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/143",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": "2022-08-09T21:10:30Z",
+      "base": "1.19",
+      "head": "block-data",
+      "head_sha": "157591eab595f2360f6dba6db8955c60a47526d8"
+    },
+    {
+      "number": 141,
+      "title": "Criterion register",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/141",
+      "updated_at": "2023-02-13T17:58:02Z",
+      "merged_at": "2022-07-02T22:14:58Z",
+      "base": "1.19",
+      "head": "criterion",
+      "head_sha": "4aa430bd3519626f7f5cf79c7e92f39d7fe3cddf"
+    },
+    {
+      "number": 139,
+      "title": "Make BiomeModifications datapack-compatible.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/139",
+      "updated_at": "2023-02-13T17:57:37Z",
+      "merged_at": "2022-06-28T21:36:36Z",
+      "base": "1.19",
+      "head": "update_biome_modifications",
+      "head_sha": "dd00d6dd8174df5b74e859c275082fdaff6df151"
+    },
+    {
+      "number": 138,
+      "title": "Add mod resource packs caching for faster reloads.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/138",
+      "updated_at": "2022-06-23T23:10:29Z",
+      "merged_at": "2022-06-23T23:10:29Z",
+      "base": "1.18",
+      "head": "feature/resource_loader/caching",
+      "head_sha": "086eec00d952249fb6c8bb961bed733542476e8f"
+    },
+    {
+      "number": 137,
+      "title": "Port Biome API fixes from Fabric API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/137",
+      "updated_at": "2023-02-13T17:57:37Z",
+      "merged_at": "2022-06-19T22:37:01Z",
+      "base": "1.19",
+      "head": "fix/biome-api",
+      "head_sha": "6c6ae30ae26f75d2d778aff3e2ac54cbda34b564"
+    },
+    {
+      "number": 136,
+      "title": "1.19.1 Tracking PR",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/136",
+      "updated_at": "2022-06-19T10:10:25Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "1.19.1",
+      "head_sha": "492437374ecf8c3564e971e8fa917b22fe679c24"
+    },
+    {
+      "number": 135,
+      "title": "Add Block Entity API module.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/135",
+      "updated_at": "2022-06-27T01:43:24Z",
+      "merged_at": "2022-06-27T01:43:23Z",
+      "base": "1.18",
+      "head": "feature/block_entity",
+      "head_sha": "d2e4937caaab802a0d5a2278ffd3e13e5df0552c"
+    },
+    {
+      "number": 134,
+      "title": "Add stuff to check whether dynamic registry entries exist.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/134",
+      "updated_at": "2023-02-13T17:57:36Z",
+      "merged_at": "2022-06-20T19:39:45Z",
+      "base": "1.18",
+      "head": "feature/biome/exist",
+      "head_sha": "fe6518dca267d6c28314734300decf832081e000"
+    },
+    {
+      "number": 133,
+      "title": "Fixes #131: a possible tooltip events class-loading race.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/133",
+      "updated_at": "2023-02-13T17:57:35Z",
+      "merged_at": "2022-06-14T14:32:40Z",
+      "base": "1.18",
+      "head": "fix/tooltip_race",
+      "head_sha": "0d7740bc913f9c68a91214c6cd87d8fa2f2cd064"
+    },
+    {
+      "number": 128,
+      "title": "Improvements to Registry Entry Attributes",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/128",
+      "updated_at": "2023-02-13T17:58:02Z",
+      "merged_at": "2022-07-12T17:21:47Z",
+      "base": "1.19",
+      "head": "rea-improvements",
+      "head_sha": "a7b8d0ae6f94d8cc7a1e5661494bf79e2354bb84"
+    },
+    {
+      "number": 127,
+      "title": "Item Content Registries",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/127",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": "2022-07-11T03:17:54Z",
+      "base": "1.19",
+      "head": "item-data",
+      "head_sha": "8c475ce6e31aa646c35560f02a6a7b2519f555ef"
+    },
+    {
+      "number": 126,
+      "title": "REA: Make `dump_builtin_attachments` dump tags too",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/126",
+      "updated_at": "2023-02-13T17:58:02Z",
+      "merged_at": "2022-06-23T23:09:41Z",
+      "base": "1.19",
+      "head": "rea-dump-builtin-tags",
+      "head_sha": "a64f07535e50b9bf5ef1e2843e024fe45c17a432"
+    },
+    {
+      "number": 125,
+      "title": "Fix loading world generation objects from mods via JSON.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/125",
+      "updated_at": "2023-02-13T17:57:36Z",
+      "merged_at": "2022-06-09T00:49:44Z",
+      "base": "1.19",
+      "head": "fix/1.19_broke_json_worldgen",
+      "head_sha": "1b653e4bfe35c2c47dc0d47b9cb6b9ba12bd75a6"
+    },
+    {
+      "number": 124,
+      "title": "Override the experimental warning screen with opt-out.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/124",
+      "updated_at": "2022-06-12T18:24:52Z",
+      "merged_at": "2022-06-12T18:24:52Z",
+      "base": "1.18",
+      "head": "feature/resource_loader/experimental_screen_override",
+      "head_sha": "68d37cacfc565ca4f4d454aedf2dc5670086b5ef"
+    },
+    {
+      "number": 123,
+      "title": "Quilt Biome API Mixin Fix + Minor QuiltBiomeTest tweaks",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/123",
+      "updated_at": "2023-02-13T17:57:36Z",
+      "merged_at": "2022-06-05T01:51:27Z",
+      "base": "1.18",
+      "head": "1.18",
+      "head_sha": "f172b2284e54e01313b4a0063ab3c6112569b655"
+    },
+    {
+      "number": 122,
+      "title": "1.19-rc2",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/122",
+      "updated_at": "2023-02-13T17:58:02Z",
+      "merged_at": "2022-06-05T14:53:48Z",
+      "base": "1.19",
+      "head": "1.19",
+      "head_sha": "0ab6e164ec354cdaad025e264a7ce0bc970d6858"
+    },
+    {
+      "number": 121,
+      "title": "[REA] Fix DefaultValueProvider.Result.error()",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/121",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": "2022-05-31T17:01:12Z",
+      "base": "1.18",
+      "head": "rea-hotfix-1",
+      "head_sha": "e007d5d8e1b6aaf62e358f380f583da9745c86bc"
+    },
+    {
+      "number": 120,
+      "title": "Port Dimensions fast path + bug fix from upstream",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/120",
+      "updated_at": "2023-02-13T17:57:36Z",
+      "merged_at": "2022-06-03T01:21:52Z",
+      "base": "1.18",
+      "head": "dim-api-changes",
+      "head_sha": "534efdea700fcd1cfa84c0ae3bd31c193a8bc8c0"
+    },
+    {
+      "number": 119,
+      "title": "Create CODEOWNERS, update PR Policy",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/119",
+      "updated_at": "2023-07-31T18:19:12Z",
+      "merged_at": "2022-05-27T16:58:38Z",
+      "base": "1.18",
+      "head": "TheGlitch76-patch-1",
+      "head_sha": "c8c46bc7c63557e4dcc9787b8f93c3637b5a94b8"
+    },
+    {
+      "number": 117,
+      "title": "\"Fix\" and polish the Quilt Screen API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/117",
+      "updated_at": "2022-05-30T23:07:04Z",
+      "merged_at": "2022-05-30T00:51:22Z",
+      "base": "1.18",
+      "head": "fix/fix-screens-for-real",
+      "head_sha": "9b29ae21947f150c2ffd5bd7beb5dbd3146cbf22"
+    },
+    {
+      "number": 116,
+      "title": "Revert to class init, change to lambdas",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/116",
+      "updated_at": "2022-05-29T16:50:42Z",
+      "merged_at": "2022-05-29T16:50:42Z",
+      "base": "1.18",
+      "head": "render_layer_fix",
+      "head_sha": "9dd1dc2068a8a38810d3c4bf1ab1c4bf0ec17248"
+    },
+    {
+      "number": 114,
+      "title": "Create a fat, remapped testmod jar",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/114",
+      "updated_at": "2022-05-25T01:08:27Z",
+      "merged_at": "2022-05-25T01:08:26Z",
+      "base": "1.18",
+      "head": "fat-testmod",
+      "head_sha": "a6e8415f1c6e11e9fb2bc2116aaf7c52dde28b1c"
+    },
+    {
+      "number": 113,
+      "title": "Fix crash involving Resource Loader's Overwrites",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/113",
+      "updated_at": "2022-05-22T20:41:29Z",
+      "merged_at": "2022-05-22T20:41:24Z",
+      "base": "1.18",
+      "head": "fix/resource-loader-overwrites",
+      "head_sha": "3e11b4c11508eb877fa4d1ac3d6a2d084e1fa950"
+    },
+    {
+      "number": 110,
+      "title": "Rename command library to management library.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/110",
+      "updated_at": "2022-05-01T11:56:22Z",
+      "merged_at": "2022-05-01T11:56:22Z",
+      "base": "1.18",
+      "head": "refactor/library/management",
+      "head_sha": "50a6cf1dd1976b5fd5563f5250b79af1f29d305d"
+    },
+    {
+      "number": 109,
+      "title": "Fix issues with the recipe API.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/109",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": "2022-05-01T11:56:13Z",
+      "base": "1.18",
+      "head": "fix/recipe_api/incomplete",
+      "head_sha": "a6e9664e293e0cf590e7d942e128f92e68e31d5a"
+    },
+    {
+      "number": 107,
+      "title": "Fixes Transitive Dependencies at compile and runtime",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/107",
+      "updated_at": "2022-07-30T21:12:56Z",
+      "merged_at": "2022-05-09T15:58:12Z",
+      "base": "1.18",
+      "head": "fix-transitive-deps",
+      "head_sha": "0e841276d9bc73b50beed93a47e00e4efaf8b9f6"
+    },
+    {
+      "number": 106,
+      "title": "Add better tag support to Registry Attachment",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/106",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": "2022-06-02T16:24:34Z",
+      "base": "1.18",
+      "head": "tag-reg-attach",
+      "head_sha": "f75f49a50cef2d9cdb5ec831bd43d4ae69f2a744"
+    },
+    {
+      "number": 105,
+      "title": "Modify storing of status effect to make it more mod friendly",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/105",
+      "updated_at": "2022-08-11T17:20:04Z",
+      "merged_at": "2022-08-11T17:20:04Z",
+      "base": "1.18",
+      "head": "status-effect-patch",
+      "head_sha": "3bc0e6ca313654669dfc1b3c14d75b7915dd88f4"
+    },
+    {
+      "number": 104,
+      "title": "Block access widening.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/104",
+      "updated_at": "2022-04-29T19:07:43Z",
+      "merged_at": "2022-04-29T19:07:43Z",
+      "base": "1.18",
+      "head": "feature/block/access_widening",
+      "head_sha": "31d18dc4fd24b7a0e618c80c0020b38e95f828f3"
+    },
+    {
+      "number": 102,
+      "title": "Javadoc Improvements",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/102",
+      "updated_at": "2022-07-30T21:12:58Z",
+      "merged_at": "2022-05-27T15:05:08Z",
+      "base": "1.18",
+      "head": "fat-javadoc",
+      "head_sha": "be4185e38d171d62927c0c0f421fa4398f7ffc77"
+    },
+    {
+      "number": 100,
+      "title": "Block Extension QSL",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/100",
+      "updated_at": "2022-05-20T15:22:29Z",
+      "merged_at": null,
+      "base": "1.18",
+      "head": "1.18",
+      "head_sha": "15866658d62dd1b0c7cee6e548708e3bd2a46c7a"
+    },
+    {
+      "number": 98,
+      "title": "QSL Permissions API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/98",
+      "updated_at": "2023-05-05T13:09:57Z",
+      "merged_at": null,
+      "base": "1.19",
+      "head": "feat/permission",
+      "head_sha": "d8be3a3ce79a4925de0f6c275886b08c70e9ae29"
+    },
+    {
+      "number": 97,
+      "title": "Improve the handling of QSL icons",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/97",
+      "updated_at": "2022-04-17T16:09:12Z",
+      "merged_at": null,
+      "base": "1.18",
+      "head": "display-icon-on-modmenu",
+      "head_sha": "388becdca8e819be0e8773e147cf9d92b4d47aec"
+    },
+    {
+      "number": 96,
+      "title": "QSL Versioning, initial draft",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/96",
+      "updated_at": "2022-04-18T15:11:43Z",
+      "merged_at": "2022-04-18T15:11:43Z",
+      "base": "1.18",
+      "head": "versioning-2",
+      "head_sha": "3e15747f493e38d03977b8af872ee42bac2e4f74"
+    },
+    {
+      "number": 95,
+      "title": "Initial registry sync implementation",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/95",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": "2022-08-10T13:43:54Z",
+      "base": "1.18",
+      "head": "1.18",
+      "head_sha": "3a39385417bb06eded832c5c8a8337f2127b6f37"
+    },
+    {
+      "number": 94,
+      "title": "Initial Port of Fabric Biome API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/94",
+      "updated_at": "2023-02-13T17:57:35Z",
+      "merged_at": "2022-06-03T01:22:33Z",
+      "base": "1.18",
+      "head": "1.18",
+      "head_sha": "63d9d3e60b164178c0cf64483a881b140ca936bf"
+    },
+    {
+      "number": 93,
+      "title": "Make resource pack streaming flattened.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/93",
+      "updated_at": "2022-03-31T19:43:37Z",
+      "merged_at": "2022-03-31T19:43:37Z",
+      "base": "1.18",
+      "head": "feature/resource_loader/stream_packs",
+      "head_sha": "33d40b7362bf83590ec0d927f8d04e08ab0b4d39"
+    },
+    {
+      "number": 92,
+      "title": "Typo and anchor fixes in CONTRIBUTING.md",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/92",
+      "updated_at": "2022-03-26T10:28:27Z",
+      "merged_at": "2022-03-26T10:27:50Z",
+      "base": "1.18",
+      "head": "fix/contributing.md",
+      "head_sha": "2a2a7822140ba3d9a7d6069832880a46242af202"
+    },
+    {
+      "number": 91,
+      "title": "Dimension API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/91",
+      "updated_at": "2023-02-13T17:57:35Z",
+      "merged_at": "2022-04-04T15:41:22Z",
+      "base": "1.18",
+      "head": "feat/worldgen/dimension",
+      "head_sha": "c89d6f145b12a2f4248de7d3f56f463d8a827a3e"
+    },
+    {
+      "number": 90,
+      "title": "Add a method for quick registration in RegistryEntryContext.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/90",
+      "updated_at": "2022-04-05T14:35:37Z",
+      "merged_at": "2022-04-05T14:35:37Z",
+      "base": "1.18",
+      "head": "feature/register_in_registry_entry_context",
+      "head_sha": "ab1c696952c7e0b2e7502cec39b0d2f92702d786"
+    },
+    {
+      "number": 89,
+      "title": "Fix registry monitor with registration in 1.18.2, fix Block.asItem() …",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/89",
+      "updated_at": "2022-03-23T15:15:12Z",
+      "merged_at": "2022-03-23T15:15:12Z",
+      "base": "1.18",
+      "head": "fix/registry_monitor",
+      "head_sha": "6ef5193751b9205c9a656dd518b2caef306810e4"
+    },
+    {
+      "number": 88,
+      "title": "Fix Command API registration method in 1.19 for registry-dependent arguments",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/88",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": "2022-06-03T00:46:02Z",
+      "base": "1.19",
+      "head": "fix/command_api_breakage",
+      "head_sha": "b6c5fea20fdbc65d03158a6baf750b76cd9afc79"
+    },
+    {
+      "number": 87,
+      "title": "Add a way to register new resource pack providers.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/87",
+      "updated_at": "2022-05-14T08:39:46Z",
+      "merged_at": "2022-05-14T08:39:46Z",
+      "base": "1.18",
+      "head": "feature/dynamic_resource_pack",
+      "head_sha": "cacf7d8c44f20e270675c9b4c052b8ba052c42f7"
+    },
+    {
+      "number": 84,
+      "title": "Fix MC-197259: Modded blocks not present in debug world types.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/84",
+      "updated_at": "2022-03-10T15:09:47Z",
+      "merged_at": "2022-03-10T15:09:47Z",
+      "base": "1.18",
+      "head": "fix/MC-197259",
+      "head_sha": "205f4a6392b902199b0cdaf81458efe5daeda78c"
+    },
+    {
+      "number": 83,
+      "title": "Add rendering module",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/83",
+      "updated_at": "2022-09-30T21:35:02Z",
+      "merged_at": null,
+      "base": "1.18",
+      "head": "rendering-module",
+      "head_sha": "0969b10ca0a6db7763f1920cb66b27c2b9d137df"
+    },
+    {
+      "number": 82,
+      "title": "Recipe Remainder API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/82",
+      "updated_at": "2022-09-23T18:30:38Z",
+      "merged_at": null,
+      "base": "1.18",
+      "head": "recipe-remainder-api",
+      "head_sha": "10fdb7619523b602cd55f94884f46ddcb374a973"
+    },
+    {
+      "number": 81,
+      "title": "Screen API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/81",
+      "updated_at": "2022-05-13T21:03:04Z",
+      "merged_at": "2022-05-13T21:03:03Z",
+      "base": "1.18",
+      "head": "screen-api",
+      "head_sha": "25a2c1aad5b27902ed14e261ca95c403a924b9f3"
+    },
+    {
+      "number": 78,
+      "title": "Migrate to Quilt Loader, auto-generate `quilt.mod.json`",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/78",
+      "updated_at": "2022-04-10T22:02:30Z",
+      "merged_at": "2022-04-10T22:02:20Z",
+      "base": "1.18",
+      "head": "quilt-loader",
+      "head_sha": "5a2a25a3926c5be48b447618251d2b7bbec97413"
+    },
+    {
+      "number": 77,
+      "title": "Recipe API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/77",
+      "updated_at": "2022-04-19T14:19:46Z",
+      "merged_at": "2022-04-19T14:19:46Z",
+      "base": "1.18",
+      "head": "feature/recipe_api",
+      "head_sha": "45987caa765604abf9db4bffff1abf979ed3070b"
+    },
+    {
+      "number": 76,
+      "title": "Port and rewrite Tag API to 22w06a.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/76",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": "2022-03-01T11:36:22Z",
+      "base": "1.18",
+      "head": "feature/tag_api_v2",
+      "head_sha": "2c02a2e221dcb6679b711843159ffdf769aa9aa1"
+    },
+    {
+      "number": 74,
+      "title": "Create a Fluid Flow API",
+      "state": "open",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/74",
+      "updated_at": "2023-06-09T03:56:17Z",
+      "merged_at": null,
+      "base": "1.20",
+      "head": "fluid-flow-api",
+      "head_sha": "82c940c3a54e122fa5d4d6a2aeb26296bdbea3e7"
+    },
+    {
+      "number": 73,
+      "title": "Create a Bow and Crossbow API in Item Extensions module ",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/73",
+      "updated_at": "2023-02-13T17:58:03Z",
+      "merged_at": "2022-08-30T10:31:12Z",
+      "base": "1.19",
+      "head": "bows-api",
+      "head_sha": "d47b98a096026a5a4cdb27f78aff520ba8ef731b"
+    },
+    {
+      "number": 72,
+      "title": "Make Gradle look way better",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/72",
+      "updated_at": "2022-02-18T22:30:28Z",
+      "merged_at": "2022-02-11T15:31:18Z",
+      "base": "1.18",
+      "head": "better-internal-deps",
+      "head_sha": "b97823c19e409e380ac356c67da629d79e2552d3"
+    },
+    {
+      "number": 71,
+      "title": "Allow built-in resource packs to have a display name",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/71",
+      "updated_at": "2022-02-14T11:10:51Z",
+      "merged_at": "2022-02-14T11:10:51Z",
+      "base": "1.18",
+      "head": "feature/resource_loader/builtin_pack_fancy_names",
+      "head_sha": "1d1a396faa375c5f949d6e67e6eedf0a06c4b52f"
+    },
+    {
+      "number": 70,
+      "title": "Fix the warnings in resource loader",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/70",
+      "updated_at": "2022-01-24T21:28:25Z",
+      "merged_at": "2022-01-24T21:27:32Z",
+      "base": "1.18",
+      "head": "fix",
+      "head_sha": "41a21d56b17ee273b14cfb1bf2ea342abcad306e"
+    },
+    {
+      "number": 69,
+      "title": "Quilt Tooltip API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/69",
+      "updated_at": "2022-02-02T17:45:55Z",
+      "merged_at": "2022-02-02T17:45:54Z",
+      "base": "1.18",
+      "head": "feature/tooltip_api",
+      "head_sha": "fafada7b1a344667f3d9b86f5211ffd47c50aab8"
+    },
+    {
+      "number": 68,
+      "title": "Command module: add server-side argument types",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/68",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": "2022-04-05T14:35:11Z",
+      "base": "1.18",
+      "head": "server-arg-types",
+      "head_sha": "93ce6a16ea985a6219830d03c0cb3d1d457276a5"
+    },
+    {
+      "number": 67,
+      "title": "Entity Object Builders",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/67",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": "2022-10-08T16:39:28Z",
+      "base": "1.19",
+      "head": "1.18",
+      "head_sha": "d994c395c9b77fc380d7c57c41c1a590b9bed3be"
+    },
+    {
+      "number": 66,
+      "title": "Entity interaction events API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/66",
+      "updated_at": "2022-08-04T17:52:55Z",
+      "merged_at": null,
+      "base": "1.18",
+      "head": "interaction-events",
+      "head_sha": "a29e836390511233aaaf8ce38de8f9f2762d3111"
+    },
+    {
+      "number": 65,
+      "title": "Block Extensions API: add map color provider setter",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/65",
+      "updated_at": "2022-01-12T22:04:57Z",
+      "merged_at": "2022-01-12T22:04:57Z",
+      "base": "1.18",
+      "head": "block-extensions",
+      "head_sha": "6765c790f212aa99783c9da4e4c50d77bc0072aa"
+    },
+    {
+      "number": 64,
+      "title": "Add Mining Levels and Tool Attributes API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/64",
+      "updated_at": "2023-08-07T15:18:28Z",
+      "merged_at": null,
+      "base": "1.18",
+      "head": "mining-and-tools",
+      "head_sha": "c70512b74fc5883056624e04910f5e0fc607f987"
+    },
+    {
+      "number": 63,
+      "title": "Fix minor typo",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/63",
+      "updated_at": "2021-12-30T10:17:09Z",
+      "merged_at": "2021-12-30T10:17:08Z",
+      "base": "1.18",
+      "head": "1.18",
+      "head_sha": "2b2f20361ef2ae33943f1b37a0028905412883a6"
+    },
+    {
+      "number": 62,
+      "title": "Feature:  event as entrypoints / Event.listenAll",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/62",
+      "updated_at": "2022-01-22T14:49:19Z",
+      "merged_at": "2022-01-22T14:49:19Z",
+      "base": "1.18",
+      "head": "feature/event_entrypoint",
+      "head_sha": "03157017b28e6ecb0d32c44826dc2b7baeab4165"
+    },
+    {
+      "number": 60,
+      "title": "Quick-fix for Block Extensions API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/60",
+      "updated_at": "2021-12-05T12:42:42Z",
+      "merged_at": "2021-12-05T12:32:54Z",
+      "base": "1.18",
+      "head": "block-extensions",
+      "head_sha": "9438dc4880531d987964af11b985c410517795b8"
+    },
+    {
+      "number": 59,
+      "title": "Key Binds API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/59",
+      "updated_at": "2025-05-19T13:15:39Z",
+      "merged_at": null,
+      "base": "1.20",
+      "head": "1.18",
+      "head_sha": "2d78d04d8300f6e3ef966aaf7b7b522ed471a97e"
+    },
+    {
+      "number": 58,
+      "title": "Support Visual Studio Code",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/58",
+      "updated_at": "2021-12-02T23:22:38Z",
+      "merged_at": "2021-12-02T22:06:06Z",
+      "base": "1.18",
+      "head": "vscode-support",
+      "head_sha": "3a6967e8d8623141fa1514b93f29c2129096a408"
+    },
+    {
+      "number": 57,
+      "title": "Fix READY lifecycle event being delayed",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/57",
+      "updated_at": "2021-12-02T19:16:50Z",
+      "merged_at": "2021-12-02T19:16:50Z",
+      "base": "1.18",
+      "head": "1.18",
+      "head_sha": "6fcc2fa4e3684a1816d9522218071b3f4b061324"
+    },
+    {
+      "number": 56,
+      "title": "Add resource reload events.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/56",
+      "updated_at": "2021-12-05T09:17:10Z",
+      "merged_at": "2021-12-05T09:15:41Z",
+      "base": "1.18",
+      "head": "feature/resource_loader_events",
+      "head_sha": "0df36e4e98f1e7723784143795a2f7960738c565"
+    },
+    {
+      "number": 55,
+      "title": "Game Rule API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/55",
+      "updated_at": "2022-08-23T01:16:48Z",
+      "merged_at": null,
+      "base": "1.18",
+      "head": "game_rule_api",
+      "head_sha": "4e5f986ef37b0e2fdc4f764fb98bc5899425469c"
+    },
+    {
+      "number": 54,
+      "title": "Loot Table API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/54",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": null,
+      "base": "1.18",
+      "head": "loot_table_api",
+      "head_sha": "db9415356814c3dbcbea93be7d09bd269a69edba"
+    },
+    {
+      "number": 53,
+      "title": "Add event phases.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/53",
+      "updated_at": "2021-11-28T21:27:38Z",
+      "merged_at": "2021-11-28T21:27:38Z",
+      "base": "1.18",
+      "head": "event_phases",
+      "head_sha": "1db5be1623c63d9bd91e922a77a3ba10b5250161"
+    },
+    {
+      "number": 43,
+      "title": "Replace license header checker, and update license headers.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/43",
+      "updated_at": "2021-11-16T19:55:54Z",
+      "merged_at": "2021-11-16T19:55:44Z",
+      "base": "1.17.1",
+      "head": "license_headers",
+      "head_sha": "0b9eae852e23598962e7c89824bbbc758a1e1df6"
+    },
+    {
+      "number": 42,
+      "title": "Entity Events module",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/42",
+      "updated_at": "2023-02-13T17:58:04Z",
+      "merged_at": "2022-10-05T10:28:30Z",
+      "base": "1.19",
+      "head": "entity",
+      "head_sha": "175757954813233e2e5ee900c4a0f241b04ddd17"
+    },
+    {
+      "number": 41,
+      "title": "Block Extensions API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/41",
+      "updated_at": "2021-12-05T09:23:36Z",
+      "merged_at": "2021-12-05T09:15:55Z",
+      "base": "1.18",
+      "head": "block-extensions",
+      "head_sha": "334c4540710b6e06d696cf629f416e224fdaf8cc"
+    },
+    {
+      "number": 40,
+      "title": "Item Group API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/40",
+      "updated_at": "2023-02-13T17:58:01Z",
+      "merged_at": "2022-01-22T21:06:44Z",
+      "base": "1.18",
+      "head": "item-groups",
+      "head_sha": "5e43e14ee2f696ce32c880febdfa000dcae11906"
+    },
+    {
+      "number": 39,
+      "title": "PR Policy",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/39",
+      "updated_at": "2022-02-25T23:54:20Z",
+      "merged_at": "2022-02-25T23:54:20Z",
+      "base": "1.18",
+      "head": "pr-policy",
+      "head_sha": "e889d4eeda7dcf7f85ab1c0781839353a6106373"
+    },
+    {
+      "number": 38,
+      "title": "Registry Module/Events",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/38",
+      "updated_at": "2022-03-05T17:46:25Z",
+      "merged_at": "2022-03-05T17:46:24Z",
+      "base": "1.18",
+      "head": "registry-events",
+      "head_sha": "62a7ffe22fb14f554949df5edfdf5d749c861ef6"
+    },
+    {
+      "number": 35,
+      "title": "Quilt Tags API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/35",
+      "updated_at": "2021-11-21T20:53:29Z",
+      "merged_at": "2021-11-21T20:53:29Z",
+      "base": "1.18",
+      "head": "tags_api",
+      "head_sha": "21436fc6a5cb803998b3cf01e4182c47dfea9bce"
+    },
+    {
+      "number": 34,
+      "title": "Networking API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/34",
+      "updated_at": "2022-02-02T18:10:55Z",
+      "merged_at": "2022-02-02T18:10:55Z",
+      "base": "1.18",
+      "head": "networking",
+      "head_sha": "a68e139c5704044c7e595e0923371e650e560ad4"
+    },
+    {
+      "number": 33,
+      "title": "Command module",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/33",
+      "updated_at": "2022-01-22T14:49:56Z",
+      "merged_at": "2022-01-22T14:49:56Z",
+      "base": "1.18",
+      "head": "commands-api",
+      "head_sha": "705ef10d32bff28af0fac8e69a453878c9d8b8fa"
+    },
+    {
+      "number": 31,
+      "title": "Crash report info API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/31",
+      "updated_at": "2021-11-18T06:49:59Z",
+      "merged_at": "2021-11-18T06:49:58Z",
+      "base": "1.17.1",
+      "head": "crash-info-api",
+      "head_sha": "673da4a2f38f209c25152d4c0a0256b1744bef35"
+    },
+    {
+      "number": 29,
+      "title": "Registry Entry Attachment API",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/29",
+      "updated_at": "2022-04-22T10:10:16Z",
+      "merged_at": "2022-04-22T10:10:16Z",
+      "base": "1.18",
+      "head": "reg-item-attributes",
+      "head_sha": "dd2bcc26c40eb979c4bb6ead3e6ee69a11f5382a"
+    },
+    {
+      "number": 27,
+      "title": "Lifecycle events",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/27",
+      "updated_at": "2021-09-23T19:40:31Z",
+      "merged_at": "2021-09-23T19:40:31Z",
+      "base": "1.17.1",
+      "head": "lifecycle-events",
+      "head_sha": "26982ceec46a872098d3db11a2985cc6642838c8"
+    },
+    {
+      "number": 26,
+      "title": "Resource Loader, unique annotation doesn't prevent conflicts.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/26",
+      "updated_at": "2022-01-25T12:21:08Z",
+      "merged_at": "2021-08-18T14:18:41Z",
+      "base": "1.17.1",
+      "head": "fix_unique",
+      "head_sha": "6eea3e9e706cd8643dc6143fcfb23e9a74b0136f"
+    },
+    {
+      "number": 24,
+      "title": "Implement crash info and add base mod metadata",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/24",
+      "updated_at": "2021-08-09T23:02:45Z",
+      "merged_at": "2021-08-09T23:02:45Z",
+      "base": "1.17.1",
+      "head": "crash-info",
+      "head_sha": "b6f70961d745e3de98c42e945feaf47b8b9572c6"
+    },
+    {
+      "number": 22,
+      "title": "Block Extensions API module",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/22",
+      "updated_at": "2021-10-12T08:31:40Z",
+      "merged_at": null,
+      "base": "1.17.1",
+      "head": "block-extensions",
+      "head_sha": "489ca6da8a8ec9adb7633f440a8359a7c05d847b"
+    },
+    {
+      "number": 21,
+      "title": "Blocks API library",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/21",
+      "updated_at": "2021-08-01T19:05:55Z",
+      "merged_at": null,
+      "base": "1.17.1",
+      "head": "blocks-library",
+      "head_sha": "78f726858a465e3361521b52f35ab20f634f35cf"
+    },
+    {
+      "number": 20,
+      "title": "Enchantment API module",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/20",
+      "updated_at": "2023-04-12T01:17:26Z",
+      "merged_at": null,
+      "base": "1.17.1",
+      "head": "enchantment-api",
+      "head_sha": "367232fb518f50d085023fdf00b60c46472d51ee"
+    },
+    {
+      "number": 19,
+      "title": "Tool Interaction Recipes API module",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/19",
+      "updated_at": "2021-08-01T18:34:21Z",
+      "merged_at": null,
+      "base": "1.17.1",
+      "head": "blocks-module",
+      "head_sha": "bc8578a6f1cc167ec09229db42a2775ebffd44f3"
+    },
+    {
+      "number": 18,
+      "title": "Item Setting API module",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/18",
+      "updated_at": "2022-02-26T16:13:45Z",
+      "merged_at": "2022-02-26T16:13:44Z",
+      "base": "1.18",
+      "head": "1.17.1",
+      "head_sha": "f3eb73dc2751fde7ce163a1bee07faaaf49f9a25"
+    },
+    {
+      "number": 17,
+      "title": "Resource loader module.",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/17",
+      "updated_at": "2021-08-13T18:07:34Z",
+      "merged_at": "2021-08-13T18:07:34Z",
+      "base": "1.17.1",
+      "head": "resource-loader",
+      "head_sha": "961cf9f07dd7776478f20a38d5a4688e1e8d7d11"
+    },
+    {
+      "number": 15,
+      "title": "I made a fatal mistake: event api, license headers",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/15",
+      "updated_at": "2021-07-22T22:44:51Z",
+      "merged_at": "2021-07-22T22:44:12Z",
+      "base": "1.17",
+      "head": "i5/events",
+      "head_sha": "407f0020bd1750b2153c0863f3dec9fe260fe3aa"
+    },
+    {
+      "number": 9,
+      "title": "Initial event api, license headers",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/9",
+      "updated_at": "2021-07-22T22:38:37Z",
+      "merged_at": "2021-07-22T22:38:37Z",
+      "base": "1.17",
+      "head": "i5/events",
+      "head_sha": "fac8102d582432ac64046f712776201e6cd66df6"
+    },
+    {
+      "number": 3,
+      "title": "Lots of buildscript ",
+      "state": "closed",
+      "html_url": "https://github.com/QuiltMC/quilt-standard-libraries/pull/3",
+      "updated_at": "2021-07-20T06:20:38Z",
+      "merged_at": "2021-07-01T03:12:24Z",
+      "base": "1.17",
+      "head": "extensions",
+      "head_sha": "244910a1c3c2684be98257cc3588c4273d3abfb3"
+    }
+  ],
+  "direct_forks": [
+    {
+      "full_name": "Olafcio1/quilt-standard-libraries",
+      "html_url": "https://github.com/Olafcio1/quilt-standard-libraries",
+      "default_branch": "1.21.5",
+      "pushed_at": "2026-08-31T08:26:02Z",
+      "archived": true
+    },
+    {
+      "full_name": "AutoArchives/quiltmc-quilt-standard-libraries",
+      "html_url": "https://github.com/AutoArchives/quiltmc-quilt-standard-libraries",
+      "default_branch": "1.21.5",
+      "pushed_at": "2026-01-14T05:38:25Z",
+      "archived": false
+    },
+    {
+      "full_name": "johnnycharlesw/quilt-standard-libraries",
+      "html_url": "https://github.com/johnnycharlesw/quilt-standard-libraries",
+      "default_branch": "1.21.5",
+      "pushed_at": "2026-02-07T18:27:02Z",
+      "archived": false
+    },
+    {
+      "full_name": "Leo40Git/quilt-standard-libraries",
+      "html_url": "https://github.com/Leo40Git/quilt-standard-libraries",
+      "default_branch": "1.21.5",
+      "pushed_at": "2025-09-23T12:33:09Z",
+      "archived": false
+    },
+    {
+      "full_name": "Codetoil/quilt-standard-libraries",
+      "html_url": "https://github.com/Codetoil/quilt-standard-libraries",
+      "default_branch": "1.21",
+      "pushed_at": "2025-09-03T18:58:32Z",
+      "archived": false
+    },
+    {
+      "full_name": "MrCat12-Studios/quilt-standard-libraries",
+      "html_url": "https://github.com/MrCat12-Studios/quilt-standard-libraries",
+      "default_branch": "1.21.5",
+      "pushed_at": "2025-09-09T16:12:15Z",
+      "archived": false
+    },
+    {
+      "full_name": "Pixaurora/quilt-standard-libraries",
+      "html_url": "https://github.com/Pixaurora/quilt-standard-libraries",
+      "default_branch": "1.21",
+      "pushed_at": "2025-07-24T00:16:34Z",
+      "archived": false
+    },
+    {
+      "full_name": "maloryware/quilt-standard-libraries",
+      "html_url": "https://github.com/maloryware/quilt-standard-libraries",
+      "default_branch": "1.21",
+      "pushed_at": "2024-08-24T23:53:05Z",
+      "archived": false
+    },
+    {
+      "full_name": "mathisto/quilt-standard-libraries",
+      "html_url": "https://github.com/mathisto/quilt-standard-libraries",
+      "default_branch": "1.21",
+      "pushed_at": "2024-08-24T23:53:05Z",
+      "archived": false
+    },
+    {
+      "full_name": "woodiertexas/quilt-standard-libraries",
+      "html_url": "https://github.com/woodiertexas/quilt-standard-libraries",
+      "default_branch": "1.21",
+      "pushed_at": "2024-09-08T03:46:54Z",
+      "archived": false
+    },
+    {
+      "full_name": "JdaWstripe3/qsl",
+      "html_url": "https://github.com/JdaWstripe3/qsl",
+      "default_branch": "1.21",
+      "pushed_at": "2024-08-06T16:02:37Z",
+      "archived": false
+    },
+    {
+      "full_name": "FrozenBlock/fabricated-quilt-standard-libraries",
+      "html_url": "https://github.com/FrozenBlock/fabricated-quilt-standard-libraries",
+      "default_branch": "1.21",
+      "pushed_at": "2024-07-08T23:24:58Z",
+      "archived": false
+    },
+    {
+      "full_name": "MuonMC/gluon",
+      "html_url": "https://github.com/MuonMC/gluon",
+      "default_branch": "1.21",
+      "pushed_at": "2024-07-17T19:30:33Z",
+      "archived": true
+    },
+    {
+      "full_name": "mercuryhg8020059/quilt-standard-libraries",
+      "html_url": "https://github.com/mercuryhg8020059/quilt-standard-libraries",
+      "default_branch": "1.20.3",
+      "pushed_at": "2024-04-26T04:47:12Z",
+      "archived": false
+    },
+    {
+      "full_name": "sylv256/quilt-standard-libraries",
+      "html_url": "https://github.com/sylv256/quilt-standard-libraries",
+      "default_branch": "1.20.3",
+      "pushed_at": "2024-04-04T00:14:06Z",
+      "archived": false
+    },
+    {
+      "full_name": "Spinoscythe/quilt-standard-libraries",
+      "html_url": "https://github.com/Spinoscythe/quilt-standard-libraries",
+      "default_branch": "1.20.2",
+      "pushed_at": "2024-02-19T18:57:04Z",
+      "archived": false
+    },
+    {
+      "full_name": "NeoQuilt/quilt-standard-libraries",
+      "html_url": "https://github.com/NeoQuilt/quilt-standard-libraries",
+      "default_branch": "1.20-fabric",
+      "pushed_at": "2024-01-27T11:54:29Z",
+      "archived": false
+    },
+    {
+      "full_name": "Cm037/quilt-standard-libraries",
+      "html_url": "https://github.com/Cm037/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2023-12-09T16:56:52Z",
+      "archived": false
+    },
+    {
+      "full_name": "Kneelawk/quilt-standard-libraries",
+      "html_url": "https://github.com/Kneelawk/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2023-12-09T16:56:52Z",
+      "archived": false
+    },
+    {
+      "full_name": "FirstMegaGame4/quilt-standard-libraries",
+      "html_url": "https://github.com/FirstMegaGame4/quilt-standard-libraries",
+      "default_branch": "readme-fix",
+      "pushed_at": "2024-08-25T18:25:32Z",
+      "archived": false
+    },
+    {
+      "full_name": "EthanRStokes/quilt-standard-libraries",
+      "html_url": "https://github.com/EthanRStokes/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2023-10-26T21:45:18Z",
+      "archived": false
+    },
+    {
+      "full_name": "TheBossMagnus/quilt-standard-libraries",
+      "html_url": "https://github.com/TheBossMagnus/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2023-10-01T12:07:41Z",
+      "archived": false
+    },
+    {
+      "full_name": "Koi-MC/quilt-standard-libraries",
+      "html_url": "https://github.com/Koi-MC/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2024-09-30T03:49:56Z",
+      "archived": false
+    },
+    {
+      "full_name": "soir20/quilt-standard-libraries",
+      "html_url": "https://github.com/soir20/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2024-07-31T21:14:25Z",
+      "archived": false
+    },
+    {
+      "full_name": "Virtuoel/quilt-standard-libraries",
+      "html_url": "https://github.com/Virtuoel/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2023-09-05T19:29:00Z",
+      "archived": false
+    },
+    {
+      "full_name": "Patbox/quilt-standard-libraries",
+      "html_url": "https://github.com/Patbox/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2023-08-09T19:50:00Z",
+      "archived": false
+    },
+    {
+      "full_name": "LostLuma/quilt-standard-libraries",
+      "html_url": "https://github.com/LostLuma/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2023-07-27T18:38:37Z",
+      "archived": false
+    },
+    {
+      "full_name": "CyberFlameGO/quilt-standard-libraries",
+      "html_url": "https://github.com/CyberFlameGO/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2023-07-22T10:56:40Z",
+      "archived": false
+    },
+    {
+      "full_name": "Jamalam360/quilt-standard-libraries",
+      "html_url": "https://github.com/Jamalam360/quilt-standard-libraries",
+      "default_branch": "1.20",
+      "pushed_at": "2023-07-22T09:11:24Z",
+      "archived": false
+    },
+    {
+      "full_name": "rinOfTheStars/quilt-standard-libraries",
+      "html_url": "https://github.com/rinOfTheStars/quilt-standard-libraries",
+      "default_branch": "1.20.2",
+      "pushed_at": "2024-02-03T01:30:29Z",
+      "archived": false
+    },
+    {
+      "full_name": "moehreag/quilt-standard-libraries",
+      "html_url": "https://github.com/moehreag/quilt-standard-libraries",
+      "default_branch": "1.19.4",
+      "pushed_at": "2024-03-15T06:08:21Z",
+      "archived": false
+    },
+    {
+      "full_name": "Mysterious-Dev/quilt-standard-libraries",
+      "html_url": "https://github.com/Mysterious-Dev/quilt-standard-libraries",
+      "default_branch": "1.19.4",
+      "pushed_at": "2023-04-21T12:18:35Z",
+      "archived": false
+    },
+    {
+      "full_name": "0xf24/quilt-standard-libraries",
+      "html_url": "https://github.com/0xf24/quilt-standard-libraries",
+      "default_branch": "1.19.4",
+      "pushed_at": "2023-03-17T21:16:22Z",
+      "archived": false
+    },
+    {
+      "full_name": "Pyrofab/quilt-standard-libraries",
+      "html_url": "https://github.com/Pyrofab/quilt-standard-libraries",
+      "default_branch": "1.19.3",
+      "pushed_at": "2023-04-22T01:22:24Z",
+      "archived": false
+    },
+    {
+      "full_name": "tiffanybemish/quilt-standard-libraries",
+      "html_url": "https://github.com/tiffanybemish/quilt-standard-libraries",
+      "default_branch": "1.19.3",
+      "pushed_at": "2023-05-07T21:30:36Z",
+      "archived": false
+    },
+    {
+      "full_name": "dhyces/quilt-standard-libraries",
+      "html_url": "https://github.com/dhyces/quilt-standard-libraries",
+      "default_branch": "1.19.3",
+      "pushed_at": "2023-01-30T18:01:53Z",
+      "archived": false
+    },
+    {
+      "full_name": "TheEpicBlock/quilt-standard-libraries",
+      "html_url": "https://github.com/TheEpicBlock/quilt-standard-libraries",
+      "default_branch": "1.19.3",
+      "pushed_at": "2023-01-27T16:14:37Z",
+      "archived": false
+    },
+    {
+      "full_name": "LixideMC/LixideQuilt",
+      "html_url": "https://github.com/LixideMC/LixideQuilt",
+      "default_branch": "1.19.3",
+      "pushed_at": "2023-02-11T04:58:34Z",
+      "archived": false
+    },
+    {
+      "full_name": "anonymous123-code/quilt-standard-libraries",
+      "html_url": "https://github.com/anonymous123-code/quilt-standard-libraries",
+      "default_branch": "1.19.3",
+      "pushed_at": "2023-04-23T14:36:01Z",
+      "archived": false
+    },
+    {
+      "full_name": "Ampflower/quilt-standard-libraries",
+      "html_url": "https://github.com/Ampflower/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2023-05-07T01:59:38Z",
+      "archived": false
+    },
+    {
+      "full_name": "Arathain/quilt-standard-libraries",
+      "html_url": "https://github.com/Arathain/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-12-03T18:03:47Z",
+      "archived": false
+    },
+    {
+      "full_name": "magneticflux-/quilt-standard-libraries",
+      "html_url": "https://github.com/magneticflux-/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-12-01T17:42:09Z",
+      "archived": false
+    },
+    {
+      "full_name": "zOnlyKroks/quilt-fluid",
+      "html_url": "https://github.com/zOnlyKroks/quilt-fluid",
+      "default_branch": "1.19",
+      "pushed_at": "2022-11-07T22:07:25Z",
+      "archived": false
+    },
+    {
+      "full_name": "xanderstuff/quilt-standard-libraries",
+      "html_url": "https://github.com/xanderstuff/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-12-27T10:07:11Z",
+      "archived": false
+    },
+    {
+      "full_name": "Namesarehard22/quilt-standard-libraries",
+      "html_url": "https://github.com/Namesarehard22/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-10-12T20:47:42Z",
+      "archived": false
+    },
+    {
+      "full_name": "AlexIIL/quilt-standard-libraries",
+      "html_url": "https://github.com/AlexIIL/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2024-12-15T21:10:00Z",
+      "archived": false
+    },
+    {
+      "full_name": "Juuxel/quilt-standard-libraries",
+      "html_url": "https://github.com/Juuxel/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-10-11T00:33:12Z",
+      "archived": false
+    },
+    {
+      "full_name": "Kroppeb/quilt-standard-libraries",
+      "html_url": "https://github.com/Kroppeb/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-11-27T15:26:50Z",
+      "archived": false
+    },
+    {
+      "full_name": "CanadianBaconBoi/quilt-standard-libraries",
+      "html_url": "https://github.com/CanadianBaconBoi/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-08-18T16:16:06Z",
+      "archived": false
+    },
+    {
+      "full_name": "Quplet/quilt-standard-libraries",
+      "html_url": "https://github.com/Quplet/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-12-14T01:03:52Z",
+      "archived": false
+    },
+    {
+      "full_name": "NebelNidas/quilt-standard-libraries",
+      "html_url": "https://github.com/NebelNidas/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2023-01-12T09:21:59Z",
+      "archived": false
+    },
+    {
+      "full_name": "supersaiyansubtlety/quilt-standard-libraries",
+      "html_url": "https://github.com/supersaiyansubtlety/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2025-07-14T00:04:04Z",
+      "archived": false
+    },
+    {
+      "full_name": "LemmaEOF/quilt-standard-libraries",
+      "html_url": "https://github.com/LemmaEOF/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-08-08T23:41:42Z",
+      "archived": false
+    },
+    {
+      "full_name": "oliviathevampire/quilt-standard-libraries",
+      "html_url": "https://github.com/oliviathevampire/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-09-15T16:41:57Z",
+      "archived": false
+    },
+    {
+      "full_name": "RealRTTV/quilt-standard-libraries",
+      "html_url": "https://github.com/RealRTTV/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-07-24T01:21:20Z",
+      "archived": false
+    },
+    {
+      "full_name": "peaceheis/quilt-standard-libraries",
+      "html_url": "https://github.com/peaceheis/quilt-standard-libraries",
+      "default_branch": "1.19.3-biome-injection",
+      "pushed_at": "2023-07-05T22:37:41Z",
+      "archived": false
+    },
+    {
+      "full_name": "Cypher121/quilt-standard-libraries",
+      "html_url": "https://github.com/Cypher121/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-10-30T16:46:09Z",
+      "archived": false
+    },
+    {
+      "full_name": "0xJoeMama/quilt-standard-libraries",
+      "html_url": "https://github.com/0xJoeMama/quilt-standard-libraries",
+      "default_branch": "1.19",
+      "pushed_at": "2022-10-13T12:04:54Z",
+      "archived": false
+    },
+    {
+      "full_name": "PseudoDistant/quilt-standard-libraries",
+      "html_url": "https://github.com/PseudoDistant/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-08-12T14:04:17Z",
+      "archived": false
+    },
+    {
+      "full_name": "TheGlitch76/quilt-standard-libraries",
+      "html_url": "https://github.com/TheGlitch76/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2024-06-28T16:40:25Z",
+      "archived": false
+    },
+    {
+      "full_name": "CheaterCodes/quilt-standard-libraries",
+      "html_url": "https://github.com/CheaterCodes/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-05-25T19:50:20Z",
+      "archived": false
+    },
+    {
+      "full_name": "SomeoneInParticular/quilt-standard-libraries",
+      "html_url": "https://github.com/SomeoneInParticular/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-05-03T07:11:07Z",
+      "archived": false
+    },
+    {
+      "full_name": "Azagwen/quilt-standard-libraries",
+      "html_url": "https://github.com/Azagwen/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-04-24T02:53:58Z",
+      "archived": false
+    },
+    {
+      "full_name": "eristhea/quilt-standard-libraries",
+      "html_url": "https://github.com/eristhea/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2023-01-18T03:32:19Z",
+      "archived": false
+    },
+    {
+      "full_name": "NoahvdAa/quilt-standard-libraries",
+      "html_url": "https://github.com/NoahvdAa/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-06-06T10:25:12Z",
+      "archived": false
+    },
+    {
+      "full_name": "Fusion-Flux/quilt-standard-libraries",
+      "html_url": "https://github.com/Fusion-Flux/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-03-17T23:24:23Z",
+      "archived": false
+    },
+    {
+      "full_name": "Alpha-s-Stuff/quilt-standard-libraries",
+      "html_url": "https://github.com/Alpha-s-Stuff/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-09-17T00:07:35Z",
+      "archived": false
+    },
+    {
+      "full_name": "Bubblie01/quilt-standard-libraries",
+      "html_url": "https://github.com/Bubblie01/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-06-07T21:09:52Z",
+      "archived": false
+    },
+    {
+      "full_name": "PepperCode1/quilt-standard-libraries",
+      "html_url": "https://github.com/PepperCode1/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-03-06T21:40:52Z",
+      "archived": false
+    },
+    {
+      "full_name": "RedstoneParadox/quilt-standard-libraries",
+      "html_url": "https://github.com/RedstoneParadox/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2026-01-14T05:25:17Z",
+      "archived": false
+    },
+    {
+      "full_name": "EnnuiMadeModsOnce/quilt-standard-libraries",
+      "html_url": "https://github.com/EnnuiMadeModsOnce/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2023-09-11T19:35:34Z",
+      "archived": true
+    },
+    {
+      "full_name": "IotaBread/quilt-standard-libraries",
+      "html_url": "https://github.com/IotaBread/quilt-standard-libraries",
+      "default_branch": "1.18",
+      "pushed_at": "2022-01-12T19:43:37Z",
+      "archived": false
+    },
+    {
+      "full_name": "PotatoPresident/quilt-standard-libraries",
+      "html_url": "https://github.com/PotatoPresident/quilt-standard-libraries",
+      "default_branch": "1.17.1",
+      "pushed_at": "2021-10-05T21:26:58Z",
+      "archived": false
+    },
+    {
+      "full_name": "QuiltLabs/quilt-standard-libraries",
+      "html_url": "https://github.com/QuiltLabs/quilt-standard-libraries",
+      "default_branch": "1.17.1",
+      "pushed_at": "2021-10-04T16:52:14Z",
+      "archived": false
+    },
+    {
+      "full_name": "williambl/quilt-standard-libraries",
+      "html_url": "https://github.com/williambl/quilt-standard-libraries",
+      "default_branch": "1.17.1",
+      "pushed_at": "2023-06-23T12:49:29Z",
+      "archived": false
+    },
+    {
+      "full_name": "BetterThanUpdates/StdLibs",
+      "html_url": "https://github.com/BetterThanUpdates/StdLibs",
+      "default_branch": "b1.7.3",
+      "pushed_at": "2021-09-01T19:17:56Z",
+      "archived": false
+    },
+    {
+      "full_name": "AlphaMode/quilt-standard-libraries",
+      "html_url": "https://github.com/AlphaMode/quilt-standard-libraries",
+      "default_branch": "1.17.1",
+      "pushed_at": "2021-08-07T18:41:56Z",
+      "archived": false
+    },
+    {
+      "full_name": "FoundationGames/quilt-standard-libraries",
+      "html_url": "https://github.com/FoundationGames/quilt-standard-libraries",
+      "default_branch": "1.17.1",
+      "pushed_at": "2022-02-24T07:35:51Z",
+      "archived": false
+    },
+    {
+      "full_name": "OroArmor/quilt-standard-libraries",
+      "html_url": "https://github.com/OroArmor/quilt-standard-libraries",
+      "default_branch": "1.17.1",
+      "pushed_at": "2025-09-21T22:12:34Z",
+      "archived": false
+    },
+    {
+      "full_name": "machinesmith42/quilt-standard-libraries",
+      "html_url": "https://github.com/machinesmith42/quilt-standard-libraries",
+      "default_branch": "1.17.1",
+      "pushed_at": "2021-07-23T22:03:51Z",
+      "archived": false
+    },
+    {
+      "full_name": "grondag/quilt-standard-libraries",
+      "html_url": "https://github.com/grondag/quilt-standard-libraries",
+      "default_branch": "1.17.1",
+      "pushed_at": "2021-08-10T05:11:06Z",
+      "archived": false
+    },
+    {
+      "full_name": "theglitch76-forks/quilt-standard-libraries",
+      "html_url": "https://github.com/theglitch76-forks/quilt-standard-libraries",
+      "default_branch": "1.17.1",
+      "pushed_at": "2022-06-03T01:21:58Z",
+      "archived": false
+    },
+    {
+      "full_name": "LambdAurora/quilt-standard-libraries",
+      "html_url": "https://github.com/LambdAurora/quilt-standard-libraries",
+      "default_branch": "1.19.4",
+      "pushed_at": "2023-11-14T08:41:33Z",
+      "archived": false
+    },
+    {
+      "full_name": "i509VCB/quilt-standard-libraries",
+      "html_url": "https://github.com/i509VCB/quilt-standard-libraries",
+      "default_branch": "1.17",
+      "pushed_at": "2022-02-02T01:53:39Z",
+      "archived": false
+    }
+  ],
+  "name_description_search": [
+    "QuiltMC/quilt-standard-libraries",
+    "msork/quilt-standard-libraries-reborn"
+  ],
+  "reviewed_fork_port": {
+    "repository": "Olafcio1/quilt-standard-libraries",
+    "compare": "https://github.com/Olafcio1/quilt-standard-libraries/compare/1.21.5...1.21.11",
+    "ahead": 2,
+    "behind": 0,
+    "commits": [
+      "88436c2e73976c7c3bb3ee1d83eb3b4ea55b0144",
+      "e8a9bf9ab8b06738a39789f2a1e4cbd500972cb5"
+    ]
+  },
+  "pr393_changed_files": [
+    "build-logic/src/main/java/qsl/internal/Versions.java",
+    "library/block/block_entity/src/testmod/java/org/quiltmc/qsl/block/entity/test/ColorfulBlockEntity.java",
+    "library/block/block_entity/src/testmod/java/org/quiltmc/qsl/block/entity/test/client/BlockEntityTypeTestClient.java",
+    "library/block/block_extensions/src/main/java/org/quiltmc/qsl/block/extensions/api/client/BlockRenderLayerMap.java",
+    "library/block/block_extensions/src/main/java/org/quiltmc/qsl/block/extensions/impl/client/BlockRenderLayerMapImpl.java",
+    "library/block/block_extensions/src/main/java/org/quiltmc/qsl/block/extensions/mixin/client/RenderLayersMixin.java",
+    "library/block/block_extensions/src/testmod/java/org/quiltmc/qsl/block/extensions/test/ClientInitializer.java",
+    "library/core/lifecycle_events/src/testmod/java/org/quiltmc/qsl/lifecycle/test/event/ServerLifecycleTests.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/api/LoginPacketSender.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/api/PacketSendListeners.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/api/PacketSender.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/api/PlayerLookup.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/api/client/ClientLoginNetworking.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/api/server/ServerPlayNetworking.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/impl/AbstractChanneledNetworkAddon.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/impl/client/ClientLoginNetworkAddon.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/impl/server/ServerLoginNetworkAddon.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/impl/server/ServerPlayNetworkAddon.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/mixin/ClientConnectionMixin.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/mixin/client/ClientLoginNetworkHandlerMixin.java",
+    "library/core/networking/src/main/java/org/quiltmc/qsl/networking/mixin/server/ServerLoginNetworkHandlerMixin.java",
+    "library/core/registry/src/main/java/org/quiltmc/qsl/registry/impl/RegistryConfig.java",
+    "library/core/registry/src/main/java/org/quiltmc/qsl/registry/impl/TextSerializationUtil.java",
+    "library/core/registry/src/main/java/org/quiltmc/qsl/registry/impl/sync/ServerPackets.java",
+    "library/core/registry/src/main/java/org/quiltmc/qsl/registry/impl/sync/server/QuiltSyncTask.java",
+    "library/core/registry/src/main/java/org/quiltmc/qsl/registry/impl/sync/server/ServerRegistrySync.java",
+    "library/core/resource_loader/src/main/java/org/quiltmc/qsl/resource/loader/impl/ModPackUtil.java",
+    "library/core/resource_loader/src/main/java/org/quiltmc/qsl/resource/loader/impl/QuiltBuiltinPackProfile.java",
+    "library/core/resource_loader/src/main/java/org/quiltmc/qsl/resource/loader/impl/client/PackScreenTooltips.java",
+    "library/core/resource_loader/src/main/java/org/quiltmc/qsl/resource/loader/mixin/client/KeyedClientResourceReloaderMixin.java",
+    "library/core/resource_loader/src/testmod/java/org/quiltmc/qsl/resource/loader/test/VirtualResourcePackTestMod.java",
+    "library/core/resource_loader/src/testmod/java/org/quiltmc/qsl/resource/loader/test/client/ResourcePackProfileProviderTestMod.java",
+    "library/core/testing/src/main/java/org/quiltmc/qsl/testing/impl/game/command/QuiltTestCommand.java",
+    "library/entity/entity_events/src/main/java/org/quiltmc/qsl/entity/event/mixin/EntityMixin.java",
+    "library/entity/entity_events/src/main/java/org/quiltmc/qsl/entity/event/mixin/ServerPlayerEntityMixin.java",
+    "library/entity/entity_extensions/src/main/resources/quilt_entity_extensions.accesswidener",
+    "library/entity/entity_extensions/src/testmod/java/org/quiltmc/qsl/entity/test/mixin/networking/CreeperEntityRendererMixin.java",
+    "library/entity/multipart/src/main/java/org/quiltmc/qsl/entity/multipart/api/AbstractEntityPart.java",
+    "library/gui/screen/src/testmod/java/org/quiltmc/qsl/screen/test/client/ScreenTests.java",
+    "library/item/item_content_registry/src/main/java/org/quiltmc/qsl/item/content/registry/mixin/AbstractFurnaceBlockEntityMixin.java",
+    "library/item/item_extensions/src/testmod/java/org/quiltmc/qsl/item/extensions/test/ArmorKnockbackTest.java",
+    "library/item/item_extensions/src/testmod/java/org/quiltmc/qsl/item/extensions/test/TransitiveAccessWidenerTest.java",
+    "library/item/item_setting/src/testmod/java/org/quiltmc/qsl/item/test/CustomDamageTest.java",
+    "library/management/chat/src/main/java/org/quiltmc/qsl/chat/mixin/ServerPlayerEntityMixin.java",
+    "library/management/client_command/src/main/java/org/quiltmc/qsl/command/impl/client/ClientCommandInternals.java",
+    "library/management/client_command/src/main/java/org/quiltmc/qsl/command/mixin/client/ClientCommandSourceMixin.java",
+    "library/management/client_command/src/main/java/org/quiltmc/qsl/command/mixin/client/ClientPlayNetworkHandlerMixin.java",
+    "library/management/command/src/main/java/org/quiltmc/qsl/command/mixin/CommandManagerMixin.java",
+    "library/rendering/entity_rendering/src/main/java/org/quiltmc/qsl/rendering/entity/mixin/client/ArmorFeatureRendererMixin.java",
+    "library/rendering/entity_rendering/src/testmod/java/org/quiltmc/qsl/rendering/entity/test/EntityRenderingTestmod.java",
+    "library/worldgen/dimension/src/main/java/org/quiltmc/qsl/worldgen/dimension/impl/QuiltDimensionsImpl.java",
+    "library/worldgen/dimension/src/main/java/org/quiltmc/qsl/worldgen/dimension/mixin/WorldSaveStorageBugfixMixin.java"
+  ]
+}
