@@ -12,18 +12,21 @@ Use isolated Gradle builds or worktrees with disposable Gradle homes and legal
 local game installations. Log exact versions, artifact hashes, commands, exit
 statuses and test evidence.
 
-1. Create a minimal Quilt mod using Java 25, Quilt Loader 0.30.2 and 26.3.
-   Start with a QMJ initializer and one observable assertion on each side.
-   Boot from the official Quilt metadata as the control.
-2. Test Quilt Loom 1.15.1 and Fabric Loom 1.19.7 independently with Gradle
-   9.9.3. Inspect Gradle tasks, dependencies, generated runs and output
-   JARs. For Fabric Loom, compile using its no-remap plugin and use the
-   official Quilt runtime for launch. Test a plain Java build separately
-   if the plugin paths prevent a clean Quilt launch or production output.
-3. Add one client and one common Mixin with observable effects, one access
+### M1A · Build and boot the no-remap probe
+
+Complete for Minecraft 26.3 on Linux x86-64. Plain Gradle Java 9.9.3 and
+official Quilt Loader 0.30.2 passed the client and dedicated-server smoke
+tests. Fabric Loom 1.19.7 also passed both launches using the same Quilt
+profiles. Quilt Loom 1.15.1 requires a mapping dependency during setup.
+Use plain Gradle Java for the pilot. See the
+[comparison and reproduction commands](milestones/M1A.md).
+
+### M1B · Validate mod mechanisms and pilot modules
+
+1. Add one client and one common Mixin with observable effects, one access
    rule and one interface-injection check. Verify descriptor generation,
    resource processing, test fixture discovery and a nested sample mod.
-4. Bring up `qsl_base` and `crash_info` only. Retain IDs `quilt_base` and
+2. Bring up `qsl_base` and `crash_info` only. Retain IDs `quilt_base` and
    `quilt_crash_info`, public event and entrypoint behavior, and the original
    notices. Record the API signature diff and every namespace translation.
 

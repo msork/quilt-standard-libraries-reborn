@@ -1,0 +1,5 @@
+apply from: "../fixture.gradle"
+
+dependencies {
+	compileOnly files(providers.gradleProperty("minecraftClientJar").get())
+}

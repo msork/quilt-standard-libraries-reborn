@@ -1,0 +1,27 @@
+plugins.apply("java-library")
+
+base {
+	archivesName = "qsl-reborn-m1a"
+}
+version = "1.0.0"
+
+java {
+	toolchain.languageVersion = JavaLanguageVersion.of(25)
+}
+tasks.withType(JavaCompile).configureEach {
+	options.release = 25
+	options.encoding = "UTF-8"
+}
+sourceSets.main {
+	java.setSrcDirs([file("../fixture/src/main/java")])
+	resources.setSrcDirs([file("../fixture/src/main/resources")])
+}
+tasks.named("jar", Jar) {
+	from("../../../LICENSE")
+	preserveFileTimestamps = false
+	reproducibleFileOrder = true
+}
+
+dependencies {
+	compileOnly files(providers.gradleProperty("quiltLoaderJar").get())
+}

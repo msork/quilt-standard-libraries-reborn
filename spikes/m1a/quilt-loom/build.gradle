@@ -1,0 +1,8 @@
+plugins {
+	id("org.quiltmc.loom") version "1.15.1"
+}
+apply from: "../fixture.gradle"
+
+dependencies {
+	minecraft "com.mojang:minecraft:26.3"
+}

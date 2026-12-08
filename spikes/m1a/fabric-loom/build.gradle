@@ -1,0 +1,8 @@
+plugins {
+	id("net.fabricmc.fabric-loom") version "1.19.7"
+}
+apply from: "../fixture.gradle"
+
+dependencies {
+	minecraft "com.mojang:minecraft:26.3"
+}

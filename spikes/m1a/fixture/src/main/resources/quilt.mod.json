@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "quilt_loader": {
+    "group": "org.quiltmc.reborn",
+    "id": "qsl_reborn_m1a",
+    "version": "1.0.0",
+    "load_type": "always",
+    "intermediate_mappings": "net.fabricmc:intermediary",
+    "metadata": {
+      "name": "QSL Reborn M1A toolchain probe",
+      "license": "Apache-2.0"
+    },
+    "depends": [
+      { "id": "quilt_loader", "versions": "=0.30.2" },
+      { "id": "minecraft", "versions": "=26.3" },
+      { "id": "java", "versions": ">=25" }
+    ],
+    "entrypoints": {
+      "pre_launch": "org.quiltmc.reborn.spike.CommonProbe",
+      "client": "org.quiltmc.reborn.spike.ClientProbe"
+    }
+  }
+}
